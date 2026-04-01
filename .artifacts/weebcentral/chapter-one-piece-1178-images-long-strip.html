@@ -1,0 +1,165 @@
+<section
+	class="flex-1 flex flex-col pb-4 cursor-pointer"
+	:class="{ 'gap-4': gap }"
+	x-data="{ 
+		scrollDown() { window.scrollBy({ top: window.innerHeight * 0.75, behavior: 'smooth' }); },
+		scrollUp() { window.scrollBy({ top: -window.innerHeight * 0.75, behavior: 'smooth' }); },
+		handleClick(e) {
+			const clickX = e.clientX;
+			const sectionWidth = e.currentTarget.getBoundingClientRect().width;
+			const isLeftHalf = clickX < sectionWidth / 2;
+
+			if (isLeftHalf) {
+				this.scrollUp();
+			} else {
+				this.scrollDown();
+			}
+		},
+	}"
+	hx-get="https://weebcentral.com/chapters/01KMRF9PB6E2R9KVZQ3SDWQZNG/images"
+	hx-trigger="change from:[name='reading_style']"
+	hx-include="[name='reading_style']"
+	hx-swap="outerHTML"
+	@click="handleClick">
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-001.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 1"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-002.png"
+		class="maw-w-full mx-auto"
+		width="1733"
+		height="1300"
+		alt="Page 2"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-003.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 3"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-004.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 4"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-005.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 5"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-006.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 6"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-007.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 7"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-008.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 8"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-009.png"
+		class="maw-w-full mx-auto"
+		width="2133"
+		height="1558"
+		alt="Page 9"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-010.png"
+		class="maw-w-full mx-auto"
+		width="2133"
+		height="1558"
+		alt="Page 10"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-011.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 11"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-012.png"
+		class="maw-w-full mx-auto"
+		width="894"
+		height="547"
+		alt="Page 12"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-013.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 13"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+	<img
+		src="https://temp.compsci88.com/manga/One-Piece/1178-014.png"
+		class="maw-w-full mx-auto"
+		width="1099"
+		height="1606"
+		alt="Page 14"
+		decoding="async"
+		loading="lazy"
+		onerror="this.onerror=null; this.src='/static/images/broken_image.jpg'" />
+	
+</section>

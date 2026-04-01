@@ -1,0 +1,291 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Inkmori" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Browse" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Search" [ref=e9] [cursor=pointer]:
+            - /url: /search
+          - link "Library" [ref=e10] [cursor=pointer]:
+            - /url: /library
+          - link "Random" [ref=e11] [cursor=pointer]:
+            - /url: /random
+      - generic [ref=e12]:
+        - button "Reader settings" [ref=e13]:
+          - img [ref=e14]
+        - button "Profile" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - img "Electric Tale! Pikachu" [ref=e26]
+          - generic [ref=e28]:
+            - link "Start reading" [ref=e29] [cursor=pointer]:
+              - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/special-missing-content-supplement--df66c37b-be90-4010-928e-9b47e68d219a
+              - img [ref=e30]
+              - text: Start reading
+            - link "Bookmark" [ref=e32] [cursor=pointer]:
+              - /url: /library
+              - img [ref=e33]
+              - text: Bookmark
+        - generic [ref=e36]:
+          - navigation [ref=e37]:
+            - generic [ref=e38]: Library
+            - generic [ref=e39]: /
+            - generic [ref=e40]: Sci-Fi
+            - generic [ref=e41]: /
+            - generic [ref=e42]: Electric Tale! Pikachu
+          - heading "Electric Tale! Pikachu" [level=1] [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - generic [ref=e46]: Author
+              - generic [ref=e47]: Nintendo
+            - generic [ref=e48]:
+              - generic [ref=e49]: Year
+              - generic [ref=e50]: "1997"
+            - generic [ref=e51]:
+              - generic [ref=e52]: Type
+              - generic [ref=e53]: Manga
+            - generic [ref=e54]:
+              - generic [ref=e55]: Status
+              - generic [ref=e56]: Complete
+          - generic [ref=e57]:
+            - generic [ref=e58]: Sci-Fi
+            - generic [ref=e59]: Monsters
+            - generic [ref=e60]: Action
+            - generic [ref=e61]: Ghosts
+          - generic [ref=e62]:
+            - heading "Synopsis" [level=3] [ref=e63]
+            - paragraph [ref=e64]: "This series is loosely based on the anime: Ash aspires to be a Pokémon Master, and together with the various friends and Pokémon that travel with him, embark on many adventures. Note: The manga was edited and censored by VIZ in its English release, since its original content was found too \"offensive\" by the American public and was made more \"kid-friendly\"."
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - heading "Chapter list" [level=2] [ref=e68]
+            - paragraph [ref=e69]: 30 entries
+          - generic [ref=e70]:
+            - paragraph [ref=e72]: Chapter catalog
+            - generic [ref=e73]:
+              - link "Special Missing Content / Supplement 93mo ago" [ref=e74] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/special-missing-content-supplement--df66c37b-be90-4010-928e-9b47e68d219a
+                - generic [ref=e77]:
+                  - paragraph [ref=e78]: Special
+                  - paragraph [ref=e79]: Missing Content / Supplement
+                - generic [ref=e80]: 93mo ago
+              - link "Chapter 20 Epilogue \"Type:Wild\" 81mo ago" [ref=e81] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-20-epilogue-typewild--b0ebf6d5-aa24-4f51-9f31-236684cb9021
+                - generic [ref=e84]:
+                  - paragraph [ref=e85]: Chapter 20
+                  - paragraph [ref=e86]: Epilogue "Type:Wild"
+                - generic [ref=e87]: 81mo ago
+              - link "Chapter 19 Ash vs. Gary 98mo ago" [ref=e88] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-19-ash-vs-gary--ee500f1c-e977-40cf-adca-62add746586b
+                - generic [ref=e91]:
+                  - paragraph [ref=e92]: Chapter 19
+                  - paragraph [ref=e93]: Ash vs. Gary
+                - generic [ref=e94]: 98mo ago
+              - link "Chapter 18 Pikachu's Plan 81mo ago" [ref=e95] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-18-pikachus-plan--f9f95013-4cf2-49b8-bebb-4306ae63cdfe
+                - generic [ref=e98]:
+                  - paragraph [ref=e99]: Chapter 18
+                  - paragraph [ref=e100]: Pikachu's Plan
+                - generic [ref=e101]: 81mo ago
+              - link "Chapter 17 The Orange Crew Supreme Gym Leader 81mo ago" [ref=e102] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-17-the-orange-crew-supreme-gym-leader--1e25cf64-14db-479f-8b94-38bd881fbde3
+                - generic [ref=e105]:
+                  - paragraph [ref=e106]: Chapter 17
+                  - paragraph [ref=e107]: The Orange Crew Supreme Gym Leader
+                - generic [ref=e108]: 81mo ago
+              - link "Chapter 16 You Bet Your Wife 98mo ago" [ref=e109] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-16-you-bet-your-wife--b9fee2a9-b509-4628-bc6a-11be9e7d75ec
+                - generic [ref=e112]:
+                  - paragraph [ref=e113]: Chapter 16
+                  - paragraph [ref=e114]: You Bet Your Wife
+                - generic [ref=e115]: 98mo ago
+              - link "Chapter 15 Attack of the Demon Stomach 98mo ago" [ref=e116] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-15-attack-of-the-demon-stomach--4296d256-792d-4a83-8700-5a7705e72620
+                - generic [ref=e119]:
+                  - paragraph [ref=e120]: Chapter 15
+                  - paragraph [ref=e121]: Attack of the Demon Stomach
+                - generic [ref=e122]: 98mo ago
+              - link "Chapter 14 The Orange Islands 99mo ago" [ref=e123] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-14-the-orange-islands--4eaf3e84-f2c7-4ba6-a878-4003f5ea8a93
+                - generic [ref=e126]:
+                  - paragraph [ref=e127]: Chapter 14
+                  - paragraph [ref=e128]: The Orange Islands
+                - generic [ref=e129]: 99mo ago
+              - link "Chapter 13 The Indigo Finals 98mo ago" [ref=e130] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-13-the-indigo-finals--3189cffd-b99f-4aa3-a521-1d011b93eaa9
+                - generic [ref=e133]:
+                  - paragraph [ref=e134]: Chapter 13
+                  - paragraph [ref=e135]: The Indigo Finals
+                - generic [ref=e136]: 98mo ago
+              - link "Chapter 12 Welcome to the Big Leagues 98mo ago" [ref=e137] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-12-welcome-to-the-big-leagues--3fa27305-187f-44dc-acd1-7bbdb2f923a7
+                - generic [ref=e140]:
+                  - paragraph [ref=e141]: Chapter 12
+                  - paragraph [ref=e142]: Welcome to the Big Leagues
+                - generic [ref=e143]: 98mo ago
+              - link "Chapter 11 Days of Gloom and Glory 98mo ago" [ref=e144] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-11-days-of-gloom-and-glory--4f667173-8416-4d70-83aa-300d327c2f87
+                - generic [ref=e147]:
+                  - paragraph [ref=e148]: Chapter 11
+                  - paragraph [ref=e149]: Days of Gloom and Glory
+                - generic [ref=e150]: 98mo ago
+              - link "Chapter 10 Clefairy in Space 99mo ago" [ref=e151] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-10-clefairy-in-space--7f8a41ab-cb2e-4569-8859-71a6251a4541
+                - generic [ref=e154]:
+                  - paragraph [ref=e155]: Chapter 10
+                  - paragraph [ref=e156]: Clefairy in Space
+                - generic [ref=e157]: 99mo ago
+              - link "Chapter 9 I'm Your Venesaur (Uncensored) 19mo ago" [ref=e158] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-9-im-your-venesaur-uncensored--30182047-b73a-49c3-b848-183e9398a9da
+                - generic [ref=e161]:
+                  - paragraph [ref=e162]: Chapter 9
+                  - paragraph [ref=e163]: I'm Your Venesaur (Uncensored)
+                - generic [ref=e164]: 19mo ago
+              - link "Chapter 9 I'm Your Venusaur 98mo ago" [ref=e165] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-9-im-your-venusaur--d5c2ba03-645e-4338-8543-edf38eee26b5
+                - generic [ref=e168]:
+                  - paragraph [ref=e169]: Chapter 9
+                  - paragraph [ref=e170]: I'm Your Venusaur
+                - generic [ref=e171]: 98mo ago
+              - link "Chapter 8 You Gotta Have Friends 54mo ago" [ref=e172] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-8-you-gotta-have-friends--7887eddf-9cec-4ffa-8106-4ddb3a90090d
+                - generic [ref=e175]:
+                  - paragraph [ref=e176]: Chapter 8
+                  - paragraph [ref=e177]: You Gotta Have Friends
+                - generic [ref=e178]: 54mo ago
+              - link "Chapter 8 You Gotta Have Friends 98mo ago" [ref=e179] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-8-you-gotta-have-friends--47a0a21c-451b-4d4c-894a-8d01cabed0bd
+                - generic [ref=e182]:
+                  - paragraph [ref=e183]: Chapter 8
+                  - paragraph [ref=e184]: You Gotta Have Friends
+                - generic [ref=e185]: 98mo ago
+              - link "Chapter 7 Pikachu's Excellent Adventure 98mo ago" [ref=e186] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-7-pikachus-excellent-adventure--5e619e6f-2a67-4e7c-9b7d-db65e3abba1f
+                - generic [ref=e189]:
+                  - paragraph [ref=e190]: Chapter 7
+                  - paragraph [ref=e191]: Pikachu's Excellent Adventure
+                - generic [ref=e192]: 98mo ago
+              - link "Chapter 7 Pikachu's Excellent Adventure 54mo ago" [ref=e193] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-7-pikachus-excellent-adventure--df9809e5-9047-4f9d-972b-f61fce82864f
+                - generic [ref=e196]:
+                  - paragraph [ref=e197]: Chapter 7
+                  - paragraph [ref=e198]: Pikachu's Excellent Adventure
+                - generic [ref=e199]: 54mo ago
+              - link "Chapter 6 To Evolve, or Not to Evolve, That is the Question 54mo ago" [ref=e200] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-6-to-evolve-or-not-to-evolve-that-is-the-question--1c399978-67bc-4f34-8585-6ba260c5c6db
+                - generic [ref=e203]:
+                  - paragraph [ref=e204]: Chapter 6
+                  - paragraph [ref=e205]: To Evolve, or Not to Evolve, That is the Question
+                - generic [ref=e206]: 54mo ago
+              - link "Chapter 6 To Evolve Or Not to Evolve, That Is the Question! 98mo ago" [ref=e207] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-6-to-evolve-or-not-to-evolve-that-is-the-question--910a6429-9c55-4c86-b83a-d80390cd3492
+                - generic [ref=e210]:
+                  - paragraph [ref=e211]: Chapter 6
+                  - paragraph [ref=e212]: To Evolve Or Not to Evolve, That Is the Question!
+                - generic [ref=e213]: 98mo ago
+              - link "Chapter 5 The Human Race and The Pokémon Race 54mo ago" [ref=e214] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-5-the-human-race-and-the-pokemon-race--164e9e69-deff-4fd1-86ed-2cbf5be7d3e7
+                - generic [ref=e217]:
+                  - paragraph [ref=e218]: Chapter 5
+                  - paragraph [ref=e219]: The Human Race and The Pokémon Race
+                - generic [ref=e220]: 54mo ago
+              - link "Chapter 5 The Human Race and the Pokémon Race 98mo ago" [ref=e221] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-5-the-human-race-and-the-pokemon-race--f5e941f1-265b-4cde-83e1-1b5ffb19ed72
+                - generic [ref=e224]:
+                  - paragraph [ref=e225]: Chapter 5
+                  - paragraph [ref=e226]: The Human Race and the Pokémon Race
+                - generic [ref=e227]: 98mo ago
+              - link "Chapter 4 Haunting My Dreams 54mo ago" [ref=e228] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-4-haunting-my-dreams--42b55b4a-275d-4f8e-aabe-88829788e5c8
+                - generic [ref=e231]:
+                  - paragraph [ref=e232]: Chapter 4
+                  - paragraph [ref=e233]: Haunting My Dreams
+                - generic [ref=e234]: 54mo ago
+              - link "Chapter 4 Haunting My Dreams 98mo ago" [ref=e235] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-4-haunting-my-dreams--d3320e55-6221-49a7-bc71-68f206994789
+                - generic [ref=e238]:
+                  - paragraph [ref=e239]: Chapter 4
+                  - paragraph [ref=e240]: Haunting My Dreams
+                - generic [ref=e241]: 98mo ago
+              - link "Chapter 3 Clefairy Tale 54mo ago" [ref=e242] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-3-clefairy-tale--0e7826e7-65d1-4f6a-8a08-734e44b32a89
+                - generic [ref=e245]:
+                  - paragraph [ref=e246]: Chapter 3
+                  - paragraph [ref=e247]: Clefairy Tale
+                - generic [ref=e248]: 54mo ago
+              - link "Chapter 3 Play Misty for Me 98mo ago" [ref=e249] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-3-play-misty-for-me--41499650-b2a8-4e83-b8be-e4def0ecc827
+                - generic [ref=e252]:
+                  - paragraph [ref=e253]: Chapter 3
+                  - paragraph [ref=e254]: Play Misty for Me
+                - generic [ref=e255]: 98mo ago
+              - link "Chapter 2 Clefairy Tale 98mo ago" [ref=e256] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-2-clefairy-tale--2bbf7e72-aa00-4dc7-b910-234d32853955
+                - generic [ref=e259]:
+                  - paragraph [ref=e260]: Chapter 2
+                  - paragraph [ref=e261]: Clefairy Tale
+                - generic [ref=e262]: 98mo ago
+              - link "Chapter 2 Play Misty For Me 54mo ago" [ref=e263] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-2-play-misty-for-me--2dda72d9-1af2-4f6a-89a2-3dc6030d7594
+                - generic [ref=e266]:
+                  - paragraph [ref=e267]: Chapter 2
+                  - paragraph [ref=e268]: Play Misty For Me
+                - generic [ref=e269]: 54mo ago
+              - link "Chapter 1 Pikachu, I See You 54mo ago" [ref=e270] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-1-pikachu-i-see-you--3cb99a3e-0893-4f9f-88f5-13a1e2c789ba
+                - generic [ref=e273]:
+                  - paragraph [ref=e274]: Chapter 1
+                  - paragraph [ref=e275]: Pikachu, I See You
+                - generic [ref=e276]: 54mo ago
+              - link "Chapter 1 Pikachu, I Choose You! 98mo ago" [ref=e277] [cursor=pointer]:
+                - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-1-pikachu-i-choose-you--4f702b3a-4964-4154-aae0-25d4c62b1e9a
+                - generic [ref=e280]:
+                  - paragraph [ref=e281]: Chapter 1
+                  - paragraph [ref=e282]: Pikachu, I Choose You!
+                - generic [ref=e283]: 98mo ago
+        - complementary [ref=e284]:
+          - generic [ref=e285]:
+            - paragraph [ref=e286]: Editor's note
+            - paragraph [ref=e287]: Live metadata and chapter listings powered directly by MangaDex for MVP validation.
+          - generic [ref=e288]:
+            - paragraph [ref=e289]: Reading setup
+            - generic [ref=e290]:
+              - generic [ref=e291]:
+                - term [ref=e292]: Direction
+                - definition [ref=e293]: RTL
+              - generic [ref=e294]:
+                - term [ref=e295]: Latest
+                - definition [ref=e296]: Special
+              - generic [ref=e297]:
+                - term [ref=e298]: Release
+                - definition [ref=e299]: 93mo ago
+          - complementary "Series room sponsor ad slot" [ref=e300]:
+            - generic [ref=e301]:
+              - generic [ref=e302]: Ad placement
+              - generic [ref=e303]: 300x600 / responsive
+            - generic [ref=e304]:
+              - paragraph [ref=e305]: Series room sponsor
+              - paragraph [ref=e306]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+              - generic [ref=e307]:
+                - generic [ref=e308]: series-sidebar
+                - generic [ref=e309]: Network-ready
+  - contentinfo [ref=e310]:
+    - generic [ref=e311]:
+      - generic [ref=e312]:
+        - paragraph [ref=e313]: Inkmori
+        - paragraph [ref=e314]: The digital curator / quiet shelves, faster reading.
+      - generic [ref=e315]:
+        - link "Browse" [ref=e316] [cursor=pointer]:
+          - /url: /
+        - link "Search" [ref=e318] [cursor=pointer]:
+          - /url: /search
+        - link "Library" [ref=e320] [cursor=pointer]:
+          - /url: /library
+        - link "Reading room" [ref=e322] [cursor=pointer]:
+          - /url: /read/vagabond/chapter-327

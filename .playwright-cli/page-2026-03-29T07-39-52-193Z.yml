@@ -1,0 +1,243 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Inkmori" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Browse" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Search" [ref=e9] [cursor=pointer]:
+            - /url: /search
+          - link "Library" [ref=e10] [cursor=pointer]:
+            - /url: /library
+          - link "Random" [ref=e11] [cursor=pointer]:
+            - /url: /random
+      - generic [ref=e12]:
+        - button "Reader settings" [ref=e13]:
+          - img [ref=e14]
+        - button "Profile" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "Vagabond" [ref=e24]
+        - generic [ref=e26]:
+          - generic [ref=e27]: Featured selection
+          - heading "A quieter manga room for late-night reading." [level=1] [ref=e28]
+          - paragraph [ref=e29]: Inkmori takes the speed of practical reading sites and reframes it with cinematic restraint, tactile dark surfaces, and a catalog that feels curated instead of dumped.
+          - generic [ref=e30]:
+            - link "Read now" [ref=e31] [cursor=pointer]:
+              - /url: /read/vagabond/chapter-327
+              - img [ref=e32]
+              - text: Read now
+            - link "View details" [ref=e34] [cursor=pointer]:
+              - /url: /series/vagabond
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - heading "Editor's Picks" [level=2] [ref=e38]
+            - paragraph [ref=e39]: Hand-selected narratives for the discerning reader.
+          - link "Explore all" [ref=e40] [cursor=pointer]:
+            - /url: /search
+        - generic [ref=e41]:
+          - link "Dandadan Ongoing Dandadan" [ref=e42] [cursor=pointer]:
+            - /url: /series/dandadan
+            - generic [ref=e43]:
+              - img "Dandadan" [ref=e44]
+              - generic [ref=e46]:
+                - generic [ref=e47]: Ongoing
+                - heading "Dandadan" [level=3] [ref=e48]
+          - generic [ref=e49]:
+            - link "Monster Monster A precision thriller displayed with colder pigment and cleaner spacing, so each metadata line feels forensic. Mystery Drama" [ref=e50] [cursor=pointer]:
+              - /url: /series/monster
+              - img "Monster" [ref=e52]
+              - generic [ref=e53]:
+                - heading "Monster" [level=4] [ref=e54]
+                - paragraph [ref=e55]: A precision thriller displayed with colder pigment and cleaner spacing, so each metadata line feels forensic.
+                - generic [ref=e56]:
+                  - generic [ref=e57]: Mystery
+                  - generic [ref=e58]: Drama
+            - link "Solo Leveling Solo Leveling Built for long-strip reading, but the catalog skin keeps the presentation elegant instead of over-lit. Action Fantasy" [ref=e59] [cursor=pointer]:
+              - /url: /series/solo-leveling
+              - img "Solo Leveling" [ref=e61]
+              - generic [ref=e62]:
+                - heading "Solo Leveling" [level=4] [ref=e63]
+                - paragraph [ref=e64]: Built for long-strip reading, but the catalog skin keeps the presentation elegant instead of over-lit.
+                - generic [ref=e65]:
+                  - generic [ref=e66]: Action
+                  - generic [ref=e67]: Fantasy
+      - generic [ref=e69]:
+        - heading "Trending this week" [level=2] [ref=e71]
+        - generic [ref=e73]:
+          - link "Vagabond Steel and silence Issue 07 Vagabond Curated in the night room Vagabond Chapter 327 MANGA 3 days ago Hiatus Action Historical" [ref=e74] [cursor=pointer]:
+            - /url: /series/vagabond
+            - generic [ref=e75]:
+              - img "Vagabond" [ref=e76]
+              - generic [ref=e80]: Steel and silence
+              - generic [ref=e81]:
+                - generic [ref=e82]: Issue 07
+                - generic [ref=e83]:
+                  - paragraph [ref=e84]: Vagabond
+                  - paragraph [ref=e85]: Curated in the night room
+            - generic [ref=e86]:
+              - generic [ref=e87]:
+                - generic [ref=e88]:
+                  - paragraph [ref=e89]: Vagabond
+                  - paragraph [ref=e90]: Chapter 327
+                - generic [ref=e91]: MANGA
+              - generic [ref=e92]:
+                - generic [ref=e93]: 3 days ago
+                - generic [ref=e94]: Hiatus
+              - generic [ref=e95]:
+                - generic [ref=e96]: Action
+                - generic [ref=e97]: Historical
+          - link "Dandadan Static, speed, impact New run Dandadan Curated in the night room Dandadan Chapter 183 MANGA 5 hours ago Ongoing Action Comedy" [ref=e98] [cursor=pointer]:
+            - /url: /series/dandadan
+            - generic [ref=e99]:
+              - img "Dandadan" [ref=e100]
+              - generic [ref=e104]: Static, speed, impact
+              - generic [ref=e105]:
+                - generic [ref=e106]: New run
+                - generic [ref=e107]:
+                  - paragraph [ref=e108]: Dandadan
+                  - paragraph [ref=e109]: Curated in the night room
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - generic [ref=e112]:
+                  - paragraph [ref=e113]: Dandadan
+                  - paragraph [ref=e114]: Chapter 183
+                - generic [ref=e115]: MANGA
+              - generic [ref=e116]:
+                - generic [ref=e117]: 5 hours ago
+                - generic [ref=e118]: Ongoing
+              - generic [ref=e119]:
+                - generic [ref=e120]: Action
+                - generic [ref=e121]: Comedy
+          - link "Monster Cold rooms, slow dread Archive Monster Curated in the night room Monster Chapter 162 MANGA catalog complete Complete Mystery Drama" [ref=e122] [cursor=pointer]:
+            - /url: /series/monster
+            - generic [ref=e123]:
+              - img "Monster" [ref=e124]
+              - generic [ref=e128]: Cold rooms, slow dread
+              - generic [ref=e129]:
+                - generic [ref=e130]: Archive
+                - generic [ref=e131]:
+                  - paragraph [ref=e132]: Monster
+                  - paragraph [ref=e133]: Curated in the night room
+            - generic [ref=e134]:
+              - generic [ref=e135]:
+                - generic [ref=e136]:
+                  - paragraph [ref=e137]: Monster
+                  - paragraph [ref=e138]: Chapter 162
+                - generic [ref=e139]: MANGA
+              - generic [ref=e140]:
+                - generic [ref=e141]: catalog complete
+                - generic [ref=e142]: Complete
+              - generic [ref=e143]:
+                - generic [ref=e144]: Mystery
+                - generic [ref=e145]: Drama
+          - link "Solo Leveling Vertical menace Night read Solo Leveling Curated in the night room Solo Leveling Chapter 200 MANHWA catalog complete Complete Action Fantasy" [ref=e146] [cursor=pointer]:
+            - /url: /series/solo-leveling
+            - generic [ref=e147]:
+              - img "Solo Leveling" [ref=e148]
+              - generic [ref=e152]: Vertical menace
+              - generic [ref=e153]:
+                - generic [ref=e154]: Night read
+                - generic [ref=e155]:
+                  - paragraph [ref=e156]: Solo Leveling
+                  - paragraph [ref=e157]: Curated in the night room
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - generic [ref=e160]:
+                  - paragraph [ref=e161]: Solo Leveling
+                  - paragraph [ref=e162]: Chapter 200
+                - generic [ref=e163]: MANHWA
+              - generic [ref=e164]:
+                - generic [ref=e165]: catalog complete
+                - generic [ref=e166]: Complete
+              - generic [ref=e167]:
+                - generic [ref=e168]: Action
+                - generic [ref=e169]: Fantasy
+          - link "Witch Hat Atelier Soft lines, hard craft Editor's pick Witch Hat Atelier Curated in the night room Witch Hat Atelier Chapter 83 MANGA 1 day ago Ongoing Fantasy Adventure" [ref=e170] [cursor=pointer]:
+            - /url: /series/witch-hat-atelier
+            - generic [ref=e171]:
+              - img "Witch Hat Atelier" [ref=e172]
+              - generic [ref=e176]: Soft lines, hard craft
+              - generic [ref=e177]:
+                - generic [ref=e178]: Editor's pick
+                - generic [ref=e179]:
+                  - paragraph [ref=e180]: Witch Hat Atelier
+                  - paragraph [ref=e181]: Curated in the night room
+            - generic [ref=e182]:
+              - generic [ref=e183]:
+                - generic [ref=e184]:
+                  - paragraph [ref=e185]: Witch Hat Atelier
+                  - paragraph [ref=e186]: Chapter 83
+                - generic [ref=e187]: MANGA
+              - generic [ref=e188]:
+                - generic [ref=e189]: 1 day ago
+                - generic [ref=e190]: Ongoing
+              - generic [ref=e191]:
+                - generic [ref=e192]: Fantasy
+                - generic [ref=e193]: Adventure
+      - complementary "Curated discovery partner ad slot" [ref=e195]:
+        - generic [ref=e196]:
+          - generic [ref=e197]: Ad placement
+          - generic [ref=e198]: 970x250 / responsive
+        - generic [ref=e199]:
+          - paragraph [ref=e200]: Curated discovery partner
+          - paragraph [ref=e201]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+          - generic [ref=e202]:
+            - generic [ref=e203]: homepage-mid
+            - generic [ref=e204]: Network-ready
+      - generic [ref=e205]:
+        - heading "Latest additions" [level=2] [ref=e206]
+        - generic [ref=e207]:
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - text: New arrival
+              - heading "Dandadan" [level=3] [ref=e211]
+              - paragraph [ref=e212]: A fresh issue slips into the catalog with calm, tactile framing and enough contrast to keep the art doing the heavy lifting.
+            - generic [ref=e213]:
+              - img "Vagabond" [ref=e215]
+              - generic [ref=e216]:
+                - paragraph [ref=e217]: "183"
+                - paragraph [ref=e218]: Updated 5h ago
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - heading "The Breaker" [level=4] [ref=e221]
+              - img [ref=e222]
+            - paragraph [ref=e224]: "108"
+            - paragraph [ref=e227]: Released 9h ago
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - heading "Witch Hat Atelier" [level=4] [ref=e230]
+              - img [ref=e231]
+            - paragraph [ref=e233]: "83"
+            - paragraph [ref=e236]: Released 1d ago
+          - generic [ref=e238]:
+            - generic [ref=e239]:
+              - heading "Curator's manifesto" [level=4] [ref=e240]
+              - paragraph [ref=e241]: Every week the room rotates between immediate heat, long-tail classics, and beautifully strange work that deserves better shelving.
+            - link "Read catalog" [ref=e242] [cursor=pointer]:
+              - /url: /search
+      - generic [ref=e243]:
+        - heading "Lose yourself in the ink." [level=3] [ref=e244]
+        - paragraph [ref=e245]: Join a room built for story over spectacle and art over noise.
+        - generic [ref=e246]:
+          - textbox "Enter your email for the weekly digest" [ref=e247]
+          - button "Subscribe" [ref=e248]
+  - contentinfo [ref=e249]:
+    - generic [ref=e250]:
+      - generic [ref=e251]:
+        - paragraph [ref=e252]: Inkmori
+        - paragraph [ref=e253]: The digital curator / quiet shelves, faster reading.
+      - generic [ref=e254]:
+        - link "Browse" [ref=e255] [cursor=pointer]:
+          - /url: /
+        - link "Search" [ref=e257] [cursor=pointer]:
+          - /url: /search
+        - link "Library" [ref=e259] [cursor=pointer]:
+          - /url: /library
+        - link "Reading room" [ref=e261] [cursor=pointer]:
+          - /url: /read/vagabond/chapter-327

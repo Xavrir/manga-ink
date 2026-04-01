@@ -1,0 +1,109 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Inkmori" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Browse" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Search" [ref=e9] [cursor=pointer]:
+            - /url: /search
+          - link "Library" [ref=e10] [cursor=pointer]:
+            - /url: /library
+          - link "Random" [ref=e11] [cursor=pointer]:
+            - /url: /random
+      - generic [ref=e12]:
+        - button "Reader settings" [ref=e13]:
+          - img [ref=e14]
+        - button "Profile" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]: Discovery portal
+          - heading "Find your next obsession." [level=1] [ref=e26]
+        - generic [ref=e27]:
+          - generic:
+            - img
+          - textbox "Search by title, author, or publisher..." [ref=e28]: Electric Tale! Pikachu
+      - generic [ref=e29]:
+        - complementary [ref=e30]:
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - heading "Filter by" [level=3] [ref=e33]:
+                - img [ref=e34]
+                - text: Filter by
+              - generic [ref=e38]:
+                - generic [ref=e39]:
+                  - generic [ref=e40]: Genre
+                  - generic [ref=e41]:
+                    - generic [ref=e42]: Seinen
+                    - generic [ref=e43]: Mystery
+                    - generic [ref=e44]: Fantasy
+                    - generic [ref=e45]: Historical
+                - generic [ref=e46]:
+                  - generic [ref=e47]: Type
+                  - generic [ref=e48]:
+                    - link "All formats" [ref=e49] [cursor=pointer]:
+                      - /url: /search?q=Electric+Tale%21+Pikachu&type=all
+                    - link "Manga" [ref=e50] [cursor=pointer]:
+                      - /url: /search?q=Electric+Tale%21+Pikachu&type=Manga
+                    - link "Manhwa" [ref=e51] [cursor=pointer]:
+                      - /url: /search?q=Electric+Tale%21+Pikachu&type=Manhwa
+                    - link "Manhua" [ref=e52] [cursor=pointer]:
+                      - /url: /search?q=Electric+Tale%21+Pikachu&type=Manhua
+            - paragraph [ref=e54]: "\"The library is a sphere whose exact center is any one of its hexagons and whose circumference is inaccessible.\""
+            - complementary "Search shelf sponsor ad slot" [ref=e55]:
+              - generic [ref=e56]:
+                - generic [ref=e57]: Ad placement
+                - generic [ref=e58]: 300x250
+              - generic [ref=e59]:
+                - paragraph [ref=e60]: Search shelf sponsor
+                - paragraph [ref=e61]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+                - generic [ref=e62]:
+                  - generic [ref=e63]: search-sidebar
+                  - generic [ref=e64]: Network-ready
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - paragraph [ref=e67]:
+              - text: Showing 1 results for
+              - generic [ref=e68]: "\"Electric Tale! Pikachu\""
+            - generic [ref=e69]:
+              - img [ref=e70]
+              - img [ref=e75]
+          - link "Electric Tale! Pikachu Sci-Fi MangaDex Electric Tale! Pikachu Curated in the night room Electric Tale! Pikachu MANGA Complete Sci-Fi Monsters" [ref=e80] [cursor=pointer]:
+            - /url: /series/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07
+            - generic [ref=e81]:
+              - img "Electric Tale! Pikachu" [ref=e82]
+              - generic [ref=e86]: Sci-Fi
+              - generic [ref=e87]:
+                - generic [ref=e88]: MangaDex
+                - generic [ref=e89]:
+                  - paragraph [ref=e90]: Electric Tale! Pikachu
+                  - paragraph [ref=e91]: Curated in the night room
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - paragraph [ref=e95]: Electric Tale! Pikachu
+                  - paragraph
+                - generic [ref=e96]: MANGA
+              - generic [ref=e98]: Complete
+              - generic [ref=e99]:
+                - generic [ref=e100]: Sci-Fi
+                - generic [ref=e101]: Monsters
+  - contentinfo [ref=e102]:
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - paragraph [ref=e105]: Inkmori
+        - paragraph [ref=e106]: The digital curator / quiet shelves, faster reading.
+      - generic [ref=e107]:
+        - link "Browse" [ref=e108] [cursor=pointer]:
+          - /url: /
+        - link "Search" [ref=e110] [cursor=pointer]:
+          - /url: /search
+        - link "Library" [ref=e112] [cursor=pointer]:
+          - /url: /library
+        - link "Reading room" [ref=e114] [cursor=pointer]:
+          - /url: /read/vagabond/chapter-327

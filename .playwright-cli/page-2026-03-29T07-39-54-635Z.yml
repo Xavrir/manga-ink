@@ -1,0 +1,46 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Inkmori" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Browse" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Search" [ref=e9] [cursor=pointer]:
+            - /url: /search
+          - link "Library" [ref=e10] [cursor=pointer]:
+            - /url: /library
+          - link "Random" [ref=e11] [cursor=pointer]:
+            - /url: /random
+      - generic [ref=e12]:
+        - button "Reader settings" [ref=e13]:
+          - img [ref=e14]
+        - button "Profile" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e21]:
+    - main [ref=e22]:
+      - generic [ref=e23]:
+        - heading "Your Private Collection" [level=1] [ref=e24]
+        - paragraph [ref=e25]: A silent archive of the worlds you've visited and the ones you've yet to explore. Curated by you, hosted by Inkmori.
+      - generic [ref=e26]:
+        - button "Recently Read" [ref=e27]: Recently Read
+        - button "Bookmarked" [ref=e29]
+        - button "History" [ref=e30]
+      - generic [ref=e31]:
+        - paragraph [ref=e32]: The shelves are still quiet.
+        - paragraph [ref=e33]: Open a chapter and Inkmori will keep your place here.
+  - contentinfo [ref=e34]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - paragraph [ref=e37]: Inkmori
+        - paragraph [ref=e38]: The digital curator / quiet shelves, faster reading.
+      - generic [ref=e39]:
+        - link "Browse" [ref=e40] [cursor=pointer]:
+          - /url: /
+        - link "Search" [ref=e42] [cursor=pointer]:
+          - /url: /search
+        - link "Library" [ref=e44] [cursor=pointer]:
+          - /url: /library
+        - link "Reading room" [ref=e46] [cursor=pointer]:
+          - /url: /read/vagabond/chapter-327

@@ -1,0 +1,596 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Inkmori" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Browse" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Search" [ref=e9] [cursor=pointer]:
+            - /url: /search
+          - link "Library" [ref=e10] [cursor=pointer]:
+            - /url: /library
+          - link "Random" [ref=e11] [cursor=pointer]:
+            - /url: /random
+      - generic [ref=e12]:
+        - button "Reader settings" [ref=e13]:
+          - img [ref=e14]
+        - button "Profile" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]: Discovery portal
+          - heading "Find your next obsession." [level=1] [ref=e26]
+        - generic [ref=e27]:
+          - generic:
+            - img
+          - textbox "Search by title, author, or publisher..." [ref=e28]: one piece
+      - generic [ref=e29]:
+        - complementary [ref=e30]:
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - heading "Filter by" [level=3] [ref=e33]:
+                - img [ref=e34]
+                - text: Filter by
+              - generic [ref=e38]:
+                - generic [ref=e39]:
+                  - generic [ref=e40]: Genre
+                  - generic [ref=e41]:
+                    - generic [ref=e42]: Seinen
+                    - generic [ref=e43]: Mystery
+                    - generic [ref=e44]: Fantasy
+                    - generic [ref=e45]: Historical
+                - generic [ref=e46]:
+                  - generic [ref=e47]: Type
+                  - generic [ref=e48]:
+                    - link "All formats" [ref=e49] [cursor=pointer]:
+                      - /url: /search?q=one+piece&type=all
+                    - link "Manga" [ref=e50] [cursor=pointer]:
+                      - /url: /search?q=one+piece&type=Manga
+                    - link "Manhwa" [ref=e51] [cursor=pointer]:
+                      - /url: /search?q=one+piece&type=Manhwa
+                    - link "Manhua" [ref=e52] [cursor=pointer]:
+                      - /url: /search?q=one+piece&type=Manhua
+            - paragraph [ref=e54]: "\"The library is a sphere whose exact center is any one of its hexagons and whose circumference is inaccessible.\""
+            - complementary "Search shelf sponsor ad slot" [ref=e55]:
+              - generic [ref=e56]:
+                - generic [ref=e57]: Ad placement
+                - generic [ref=e58]: 300x250
+              - generic [ref=e59]:
+                - paragraph [ref=e60]: Search shelf sponsor
+                - paragraph [ref=e61]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+                - generic [ref=e62]:
+                  - generic [ref=e63]: search-sidebar
+                  - generic [ref=e64]: Network-ready
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - paragraph [ref=e67]:
+              - text: Showing 26 results for
+              - generic [ref=e68]: "\"one piece\""
+            - generic [ref=e69]:
+              - img [ref=e70]
+              - img [ref=e75]
+          - generic [ref=e79]:
+            - link "One Piece Academy Action MangaDex One Piece Academy Curated in the night room One Piece Academy MANGA Ongoing Action Comedy" [ref=e80] [cursor=pointer]:
+              - /url: /series/one-piece-academy--b70113a5-32a3-44e8-a28f-0e88392808ba
+              - generic [ref=e81]:
+                - img "One Piece Academy" [ref=e82]
+                - generic [ref=e86]: Action
+                - generic [ref=e87]:
+                  - generic [ref=e88]: MangaDex
+                  - generic [ref=e89]:
+                    - paragraph [ref=e90]: One Piece Academy
+                    - paragraph [ref=e91]: Curated in the night room
+              - generic [ref=e92]:
+                - generic [ref=e93]:
+                  - generic [ref=e94]:
+                    - paragraph [ref=e95]: One Piece Academy
+                    - paragraph
+                  - generic [ref=e96]: MANGA
+                - generic [ref=e98]: Ongoing
+                - generic [ref=e99]:
+                  - generic [ref=e100]: Action
+                  - generic [ref=e101]: Comedy
+            - link "One Piece Award Winning MangaDex One Piece Curated in the night room One Piece MANGA Ongoing Award Winning Sci-Fi" [ref=e102] [cursor=pointer]:
+              - /url: /series/one-piece--a1c7c817-4e59-43b7-9365-09675a149a6f
+              - generic [ref=e103]:
+                - img "One Piece" [ref=e104]
+                - generic [ref=e108]: Award Winning
+                - generic [ref=e109]:
+                  - generic [ref=e110]: MangaDex
+                  - generic [ref=e111]:
+                    - paragraph [ref=e112]: One Piece
+                    - paragraph [ref=e113]: Curated in the night room
+              - generic [ref=e114]:
+                - generic [ref=e115]:
+                  - generic [ref=e116]:
+                    - paragraph [ref=e117]: One Piece
+                    - paragraph
+                  - generic [ref=e118]: MANGA
+                - generic [ref=e120]: Ongoing
+                - generic [ref=e121]:
+                  - generic [ref=e122]: Award Winning
+                  - generic [ref=e123]: Sci-Fi
+            - 'link "One Piece: Ace’s Story—The Manga Action MangaDex One Piece: Ace’s Story—The Manga Curated in the night room One Piece: Ace’s Story—The Manga MANGA Complete Action Comedy" [ref=e124] [cursor=pointer]':
+              - /url: /series/one-piece-aces-storythe-manga--470ac1ec-c3dd-4dc2-9e5d-0104600ed1a5
+              - generic [ref=e125]:
+                - 'img "One Piece: Ace’s Story—The Manga" [ref=e126]'
+                - generic [ref=e130]: Action
+                - generic [ref=e131]:
+                  - generic [ref=e132]: MangaDex
+                  - generic [ref=e133]:
+                    - paragraph [ref=e134]: "One Piece: Ace’s Story—The Manga"
+                    - paragraph [ref=e135]: Curated in the night room
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - generic [ref=e138]:
+                    - paragraph [ref=e139]: "One Piece: Ace’s Story—The Manga"
+                    - paragraph
+                  - generic [ref=e140]: MANGA
+                - generic [ref=e142]: Complete
+                - generic [ref=e143]:
+                  - generic [ref=e144]: Action
+                  - generic [ref=e145]: Comedy
+            - link "One Piece (Official Colored) Award Winning MangaDex One Piece (Official Colored) Curated in the night room One Piece (Official Colored) MANGA Ongoing Award Winning Sci-Fi" [ref=e146] [cursor=pointer]:
+              - /url: /series/one-piece-official-colored--a2c1d849-af05-4bbc-b2a7-866ebb10331f
+              - generic [ref=e147]:
+                - img "One Piece (Official Colored)" [ref=e148]
+                - generic [ref=e152]: Award Winning
+                - generic [ref=e153]:
+                  - generic [ref=e154]: MangaDex
+                  - generic [ref=e155]:
+                    - paragraph [ref=e156]: One Piece (Official Colored)
+                    - paragraph [ref=e157]: Curated in the night room
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - generic [ref=e160]:
+                    - paragraph [ref=e161]: One Piece (Official Colored)
+                    - paragraph
+                  - generic [ref=e162]: MANGA
+                - generic [ref=e164]: Ongoing
+                - generic [ref=e165]:
+                  - generic [ref=e166]: Award Winning
+                  - generic [ref=e167]: Sci-Fi
+            - link "One Piece Party Comedy MangaDex One Piece Party Curated in the night room One Piece Party MANGA Complete Comedy Adventure" [ref=e168] [cursor=pointer]:
+              - /url: /series/one-piece-party--a0b49136-9f4d-46d4-b5dd-d5393e015009
+              - generic [ref=e169]:
+                - img "One Piece Party" [ref=e170]
+                - generic [ref=e174]: Comedy
+                - generic [ref=e175]:
+                  - generic [ref=e176]: MangaDex
+                  - generic [ref=e177]:
+                    - paragraph [ref=e178]: One Piece Party
+                    - paragraph [ref=e179]: Curated in the night room
+              - generic [ref=e180]:
+                - generic [ref=e181]:
+                  - generic [ref=e182]:
+                    - paragraph [ref=e183]: One Piece Party
+                    - paragraph
+                  - generic [ref=e184]: MANGA
+                - generic [ref=e186]: Complete
+                - generic [ref=e187]:
+                  - generic [ref=e188]: Comedy
+                  - generic [ref=e189]: Adventure
+            - link "One Piece Romance Dawn V.1 Oneshot MangaDex One Piece Romance Dawn V.1 Curated in the night room One Piece Romance Dawn V.1 MANGA Complete Oneshot Action" [ref=e190] [cursor=pointer]:
+              - /url: /series/one-piece-romance-dawn-v1--fc4eccf5-5fe6-49de-b12c-4124fcea4e16
+              - generic [ref=e191]:
+                - img "One Piece Romance Dawn V.1" [ref=e192]
+                - generic [ref=e196]: Oneshot
+                - generic [ref=e197]:
+                  - generic [ref=e198]: MangaDex
+                  - generic [ref=e199]:
+                    - paragraph [ref=e200]: One Piece Romance Dawn V.1
+                    - paragraph [ref=e201]: Curated in the night room
+              - generic [ref=e202]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]:
+                    - paragraph [ref=e205]: One Piece Romance Dawn V.1
+                    - paragraph
+                  - generic [ref=e206]: MANGA
+                - generic [ref=e208]: Complete
+                - generic [ref=e209]:
+                  - generic [ref=e210]: Oneshot
+                  - generic [ref=e211]: Action
+            - link "Dragon Ball X One Piece - Cross Epoch Oneshot MangaDex Dragon Ball X One Piece - Cross Epoch Curated in the night room Dragon Ball X One Piece - Cross Epoch MANGA Complete Oneshot Thriller" [ref=e212] [cursor=pointer]:
+              - /url: /series/dragon-ball-x-one-piece-cross-epoch--6c6236b0-0fd7-4926-8a1a-cc346a6627e3
+              - generic [ref=e213]:
+                - img "Dragon Ball X One Piece - Cross Epoch" [ref=e214]
+                - generic [ref=e218]: Oneshot
+                - generic [ref=e219]:
+                  - generic [ref=e220]: MangaDex
+                  - generic [ref=e221]:
+                    - paragraph [ref=e222]: Dragon Ball X One Piece - Cross Epoch
+                    - paragraph [ref=e223]: Curated in the night room
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - generic [ref=e226]:
+                    - paragraph [ref=e227]: Dragon Ball X One Piece - Cross Epoch
+                    - paragraph
+                  - generic [ref=e228]: MANGA
+                - generic [ref=e230]: Complete
+                - generic [ref=e231]:
+                  - generic [ref=e232]: Oneshot
+                  - generic [ref=e233]: Thriller
+            - link "ONE PIECE STRONG WORLD Action MangaDex ONE PIECE STRONG WORLD Curated in the night room ONE PIECE STRONG WORLD MANGA Complete Action Comedy" [ref=e234] [cursor=pointer]:
+              - /url: /series/one-piece-strong-world--fcb5111f-be88-4f5a-b456-22135f3eda49
+              - generic [ref=e235]:
+                - img "ONE PIECE STRONG WORLD" [ref=e236]
+                - generic [ref=e240]: Action
+                - generic [ref=e241]:
+                  - generic [ref=e242]: MangaDex
+                  - generic [ref=e243]:
+                    - paragraph [ref=e244]: ONE PIECE STRONG WORLD
+                    - paragraph [ref=e245]: Curated in the night room
+              - generic [ref=e246]:
+                - generic [ref=e247]:
+                  - generic [ref=e248]:
+                    - paragraph [ref=e249]: ONE PIECE STRONG WORLD
+                    - paragraph
+                  - generic [ref=e250]: MANGA
+                - generic [ref=e252]: Complete
+                - generic [ref=e253]:
+                  - generic [ref=e254]: Action
+                  - generic [ref=e255]: Comedy
+            - 'link "One Piece x Toriko: Taste of the Devil Fruit Oneshot MangaDex One Piece x Toriko: Taste of the Devil Fruit Curated in the night room One Piece x Toriko: Taste of the Devil Fruit MANGA Complete Oneshot Action" [ref=e256] [cursor=pointer]':
+              - /url: /series/one-piece-x-toriko-taste-of-the-devil-fruit--aab94c3a-34b4-4051-84ff-7ba9cbab0da8
+              - generic [ref=e257]:
+                - 'img "One Piece x Toriko: Taste of the Devil Fruit" [ref=e258]'
+                - generic [ref=e262]: Oneshot
+                - generic [ref=e263]:
+                  - generic [ref=e264]: MangaDex
+                  - generic [ref=e265]:
+                    - paragraph [ref=e266]: "One Piece x Toriko: Taste of the Devil Fruit"
+                    - paragraph [ref=e267]: Curated in the night room
+              - generic [ref=e268]:
+                - generic [ref=e269]:
+                  - generic [ref=e270]:
+                    - paragraph [ref=e271]: "One Piece x Toriko: Taste of the Devil Fruit"
+                    - paragraph
+                  - generic [ref=e272]: MANGA
+                - generic [ref=e274]: Complete
+                - generic [ref=e275]:
+                  - generic [ref=e276]: Oneshot
+                  - generic [ref=e277]: Action
+            - link "One Piece - Johnny & Yosaku Uncanon Adventures (Doujinshi) Action MangaDex One Piece - Johnny & Yosaku Uncanon Adventures (Doujinshi) Curated in the night room One Piece - Johnny & Yosaku Uncanon Adventures (Doujinshi) MANGA Ongoing Action Comedy" [ref=e278] [cursor=pointer]:
+              - /url: /series/one-piece-johnny-yosaku-uncanon-adventures-doujinshi--65f2e1a9-9a34-4123-a080-b3f34746e4a8
+              - generic [ref=e279]:
+                - img "One Piece - Johnny & Yosaku Uncanon Adventures (Doujinshi)" [ref=e280]
+                - generic [ref=e284]: Action
+                - generic [ref=e285]:
+                  - generic [ref=e286]: MangaDex
+                  - generic [ref=e287]:
+                    - paragraph [ref=e288]: One Piece - Johnny & Yosaku Uncanon Adventures (Doujinshi)
+                    - paragraph [ref=e289]: Curated in the night room
+              - generic [ref=e290]:
+                - generic [ref=e291]:
+                  - generic [ref=e292]:
+                    - paragraph [ref=e293]: One Piece - Johnny & Yosaku Uncanon Adventures (Doujinshi)
+                    - paragraph
+                  - generic [ref=e294]: MANGA
+                - generic [ref=e296]: Ongoing
+                - generic [ref=e297]:
+                  - generic [ref=e298]: Action
+                  - generic [ref=e299]: Comedy
+            - link "One-Punch Man - Saitama in the One Piece Universe (Doujinshi) Monsters MangaDex One-Punch Man - Saitama in the One Piece Universe (Doujinshi) Curated in the night room One-Punch Man - Saitama in the One Piece Universe (Doujinshi) MANGA Ongoing Monsters Action" [ref=e300] [cursor=pointer]:
+              - /url: /series/one-punch-man-saitama-in-the-one-piece-universe-doujinshi--a1c9cef0-540e-4f71-8891-ff7896cdde01
+              - generic [ref=e301]:
+                - img "One-Punch Man - Saitama in the One Piece Universe (Doujinshi)" [ref=e302]
+                - generic [ref=e306]: Monsters
+                - generic [ref=e307]:
+                  - generic [ref=e308]: MangaDex
+                  - generic [ref=e309]:
+                    - paragraph [ref=e310]: One-Punch Man - Saitama in the One Piece Universe (Doujinshi)
+                    - paragraph [ref=e311]: Curated in the night room
+              - generic [ref=e312]:
+                - generic [ref=e313]:
+                  - generic [ref=e314]:
+                    - paragraph [ref=e315]: One-Punch Man - Saitama in the One Piece Universe (Doujinshi)
+                    - paragraph
+                  - generic [ref=e316]: MANGA
+                - generic [ref=e318]: Ongoing
+                - generic [ref=e319]:
+                  - generic [ref=e320]: Monsters
+                  - generic [ref=e321]: Action
+            - link "One Piece Omake Comedy MangaDex One Piece Omake Curated in the night room One Piece Omake MANGA Ongoing Comedy" [ref=e322] [cursor=pointer]:
+              - /url: /series/one-piece-omake--487f1f04-75f3-4a2e-a4af-76e615e32585
+              - generic [ref=e323]:
+                - img "One Piece Omake" [ref=e324]
+                - generic [ref=e328]: Comedy
+                - generic [ref=e329]:
+                  - generic [ref=e330]: MangaDex
+                  - generic [ref=e331]:
+                    - paragraph [ref=e332]: One Piece Omake
+                    - paragraph [ref=e333]: Curated in the night room
+              - generic [ref=e334]:
+                - generic [ref=e335]:
+                  - generic [ref=e336]:
+                    - paragraph [ref=e337]: One Piece Omake
+                    - paragraph
+                  - generic [ref=e338]: MANGA
+                - generic [ref=e340]: Ongoing
+                - generic [ref=e342]: Comedy
+            - 'link "One Piece: Special Episode \"Luff\" Action MangaDex One Piece: Special Episode \"Luff\" Curated in the night room One Piece: Special Episode \"Luff\" MANGA Complete Action Comedy" [ref=e343] [cursor=pointer]':
+              - /url: /series/one-piece-special-episode-luff--7b5118a0-c0f3-409a-bca6-d5ef67e2ba2c
+              - generic [ref=e344]:
+                - 'img "One Piece: Special Episode \"Luff\"" [ref=e345]'
+                - generic [ref=e349]: Action
+                - generic [ref=e350]:
+                  - generic [ref=e351]: MangaDex
+                  - generic [ref=e352]:
+                    - paragraph [ref=e353]: "One Piece: Special Episode \"Luff\""
+                    - paragraph [ref=e354]: Curated in the night room
+              - generic [ref=e355]:
+                - generic [ref=e356]:
+                  - generic [ref=e357]:
+                    - paragraph [ref=e358]: "One Piece: Special Episode \"Luff\""
+                    - paragraph
+                  - generic [ref=e359]: MANGA
+                - generic [ref=e361]: Complete
+                - generic [ref=e362]:
+                  - generic [ref=e363]: Action
+                  - generic [ref=e364]: Comedy
+            - link "One Piece in Love Romance MangaDex One Piece in Love Curated in the night room One Piece in Love MANGA Complete Romance Comedy" [ref=e365] [cursor=pointer]:
+              - /url: /series/one-piece-in-love--0d8da574-3a62-48a8-aad2-05225160b1a6
+              - generic [ref=e366]:
+                - img "One Piece in Love" [ref=e367]
+                - generic [ref=e371]: Romance
+                - generic [ref=e372]:
+                  - generic [ref=e373]: MangaDex
+                  - generic [ref=e374]:
+                    - paragraph [ref=e375]: One Piece in Love
+                    - paragraph [ref=e376]: Curated in the night room
+              - generic [ref=e377]:
+                - generic [ref=e378]:
+                  - generic [ref=e379]:
+                    - paragraph [ref=e380]: One Piece in Love
+                    - paragraph
+                  - generic [ref=e381]: MANGA
+                - generic [ref=e383]: Complete
+                - generic [ref=e384]:
+                  - generic [ref=e385]: Romance
+                  - generic [ref=e386]: Comedy
+            - link "Seike Clone's Gate - One Piece Doujin Anthology Anthology MangaDex Seike Clone's Gate - One Piece Doujin Anthology Curated in the night room Seike Clone's Gate - One Piece Doujin Anthology MANGA Complete Anthology Boys' Love" [ref=e387] [cursor=pointer]:
+              - /url: /series/seike-clones-gate-one-piece-doujin-anthology--6db2750d-dd46-4f1b-b607-8700a7536e1e
+              - generic [ref=e388]:
+                - img "Seike Clone's Gate - One Piece Doujin Anthology" [ref=e389]
+                - generic [ref=e393]: Anthology
+                - generic [ref=e394]:
+                  - generic [ref=e395]: MangaDex
+                  - generic [ref=e396]:
+                    - paragraph [ref=e397]: Seike Clone's Gate - One Piece Doujin Anthology
+                    - paragraph [ref=e398]: Curated in the night room
+              - generic [ref=e399]:
+                - generic [ref=e400]:
+                  - generic [ref=e401]:
+                    - paragraph [ref=e402]: Seike Clone's Gate - One Piece Doujin Anthology
+                    - paragraph
+                  - generic [ref=e403]: MANGA
+                - generic [ref=e405]: Complete
+                - generic [ref=e406]:
+                  - generic [ref=e407]: Anthology
+                  - generic [ref=e408]: Boys' Love
+            - link "One Piece - How to Kiss (Doujinshi) Oneshot MangaDex One Piece - How to Kiss (Doujinshi) Curated in the night room One Piece - How to Kiss (Doujinshi) MANGA Complete Oneshot Girls' Love" [ref=e409] [cursor=pointer]:
+              - /url: /series/one-piece-how-to-kiss-doujinshi--b8574838-2a52-4bc9-988a-7fb1ed2cc81b
+              - generic [ref=e410]:
+                - img "One Piece - How to Kiss (Doujinshi)" [ref=e411]
+                - generic [ref=e415]: Oneshot
+                - generic [ref=e416]:
+                  - generic [ref=e417]: MangaDex
+                  - generic [ref=e418]:
+                    - paragraph [ref=e419]: One Piece - How to Kiss (Doujinshi)
+                    - paragraph [ref=e420]: Curated in the night room
+              - generic [ref=e421]:
+                - generic [ref=e422]:
+                  - generic [ref=e423]:
+                    - paragraph [ref=e424]: One Piece - How to Kiss (Doujinshi)
+                    - paragraph
+                  - generic [ref=e425]: MANGA
+                - generic [ref=e427]: Complete
+                - generic [ref=e428]:
+                  - generic [ref=e429]: Oneshot
+                  - generic [ref=e430]: Girls' Love
+            - link "Chopperman - Yuke Yuke! Minna no Chopper-sensei Comedy MangaDex Chopperman - Yuke Yuke! Minna no Chopper-sensei Curated in the night room Chopperman - Yuke Yuke! Minna no Chopper-sensei MANGA Complete Comedy Fantasy" [ref=e431] [cursor=pointer]:
+              - /url: /series/chopperman-yuke-yuke-minna-no-chopper-sensei--4be430ab-f261-469b-873e-ca6fb4d84645
+              - generic [ref=e432]:
+                - img "Chopperman - Yuke Yuke! Minna no Chopper-sensei" [ref=e433]
+                - generic [ref=e437]: Comedy
+                - generic [ref=e438]:
+                  - generic [ref=e439]: MangaDex
+                  - generic [ref=e440]:
+                    - paragraph [ref=e441]: Chopperman - Yuke Yuke! Minna no Chopper-sensei
+                    - paragraph [ref=e442]: Curated in the night room
+              - generic [ref=e443]:
+                - generic [ref=e444]:
+                  - generic [ref=e445]:
+                    - paragraph [ref=e446]: Chopperman - Yuke Yuke! Minna no Chopper-sensei
+                    - paragraph
+                  - generic [ref=e447]: MANGA
+                - generic [ref=e449]: Complete
+                - generic [ref=e450]:
+                  - generic [ref=e451]: Comedy
+                  - generic [ref=e452]: Fantasy
+            - link "Ohana Moyou no One-Piece Romance MangaDex Ohana Moyou no One-Piece Curated in the night room Ohana Moyou no One-Piece MANGA Complete Romance Drama" [ref=e453] [cursor=pointer]:
+              - /url: /series/ohana-moyou-no-one-piece--1e51daab-910f-434e-90ed-c1a7f31fdcb0
+              - generic [ref=e454]:
+                - img "Ohana Moyou no One-Piece" [ref=e455]
+                - generic [ref=e459]: Romance
+                - generic [ref=e460]:
+                  - generic [ref=e461]: MangaDex
+                  - generic [ref=e462]:
+                    - paragraph [ref=e463]: Ohana Moyou no One-Piece
+                    - paragraph [ref=e464]: Curated in the night room
+              - generic [ref=e465]:
+                - generic [ref=e466]:
+                  - generic [ref=e467]:
+                    - paragraph [ref=e468]: Ohana Moyou no One-Piece
+                    - paragraph
+                  - generic [ref=e469]: MANGA
+                - generic [ref=e471]: Complete
+                - generic [ref=e472]:
+                  - generic [ref=e473]: Romance
+                  - generic [ref=e474]: Drama
+            - link "One Piece - Sanji, Yoji, Goji (Doujinshi) Comedy MangaDex One Piece - Sanji, Yoji, Goji (Doujinshi) Curated in the night room One Piece - Sanji, Yoji, Goji (Doujinshi) MANGA Complete Comedy Boys' Love" [ref=e475] [cursor=pointer]:
+              - /url: /series/one-piece-sanji-yoji-goji-doujinshi--d521d5e5-8cb2-4006-85cc-4f8f19a02fb8
+              - generic [ref=e476]:
+                - img "One Piece - Sanji, Yoji, Goji (Doujinshi)" [ref=e477]
+                - generic [ref=e481]: Comedy
+                - generic [ref=e482]:
+                  - generic [ref=e483]: MangaDex
+                  - generic [ref=e484]:
+                    - paragraph [ref=e485]: One Piece - Sanji, Yoji, Goji (Doujinshi)
+                    - paragraph [ref=e486]: Curated in the night room
+              - generic [ref=e487]:
+                - generic [ref=e488]:
+                  - generic [ref=e489]:
+                    - paragraph [ref=e490]: One Piece - Sanji, Yoji, Goji (Doujinshi)
+                    - paragraph
+                  - generic [ref=e491]: MANGA
+                - generic [ref=e493]: Complete
+                - generic [ref=e494]:
+                  - generic [ref=e495]: Comedy
+                  - generic [ref=e496]: Boys' Love
+            - 'link "One Piece - Doujin Sakka Collection: Ketchup (Doujinshi) Boys'' Love MangaDex One Piece - Doujin Sakka Collection: Ketchup (Doujinshi) Curated in the night room One Piece - Doujin Sakka Collection: Ketchup (Doujinshi) MANGA Complete Boys'' Love Doujinshi" [ref=e497] [cursor=pointer]':
+              - /url: /series/one-piece-doujin-sakka-collection-ketchup-doujinshi--826b1ca7-86c7-4d5f-8d20-b0c334bff310
+              - generic [ref=e498]:
+                - 'img "One Piece - Doujin Sakka Collection: Ketchup (Doujinshi)" [ref=e499]'
+                - generic [ref=e503]: Boys' Love
+                - generic [ref=e504]:
+                  - generic [ref=e505]: MangaDex
+                  - generic [ref=e506]:
+                    - paragraph [ref=e507]: "One Piece - Doujin Sakka Collection: Ketchup (Doujinshi)"
+                    - paragraph [ref=e508]: Curated in the night room
+              - generic [ref=e509]:
+                - generic [ref=e510]:
+                  - generic [ref=e511]:
+                    - paragraph [ref=e512]: "One Piece - Doujin Sakka Collection: Ketchup (Doujinshi)"
+                    - paragraph
+                  - generic [ref=e513]: MANGA
+                - generic [ref=e515]: Complete
+                - generic [ref=e516]:
+                  - generic [ref=e517]: Boys' Love
+                  - generic [ref=e518]: Doujinshi
+            - link "One Piece Scraped source WeebCentral One Piece Curated in the night room One Piece MANGA Ongoing WeebCentral" [ref=e519] [cursor=pointer]:
+              - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+              - generic [ref=e520]:
+                - img "One Piece" [ref=e521]
+                - generic [ref=e525]: Scraped source
+                - generic [ref=e526]:
+                  - generic [ref=e527]: WeebCentral
+                  - generic [ref=e528]:
+                    - paragraph [ref=e529]: One Piece
+                    - paragraph [ref=e530]: Curated in the night room
+              - generic [ref=e531]:
+                - generic [ref=e532]:
+                  - generic [ref=e533]:
+                    - paragraph [ref=e534]: One Piece
+                    - paragraph
+                  - generic [ref=e535]: MANGA
+                - generic [ref=e537]: Ongoing
+                - generic [ref=e539]: WeebCentral
+            - link "One Piece Party Scraped source WeebCentral One Piece Party Curated in the night room One Piece Party MANGA Ongoing WeebCentral" [ref=e540] [cursor=pointer]:
+              - /url: /series/one-piece-party--wc-01J76XYB7C9TMA6MY4NSGZVEVY
+              - generic [ref=e541]:
+                - img "One Piece Party" [ref=e542]
+                - generic [ref=e546]: Scraped source
+                - generic [ref=e547]:
+                  - generic [ref=e548]: WeebCentral
+                  - generic [ref=e549]:
+                    - paragraph [ref=e550]: One Piece Party
+                    - paragraph [ref=e551]: Curated in the night room
+              - generic [ref=e552]:
+                - generic [ref=e553]:
+                  - generic [ref=e554]:
+                    - paragraph [ref=e555]: One Piece Party
+                    - paragraph
+                  - generic [ref=e556]: MANGA
+                - generic [ref=e558]: Ongoing
+                - generic [ref=e560]: WeebCentral
+            - link "Piece of Cake Scraped source WeebCentral Piece of Cake Curated in the night room Piece of Cake MANGA Ongoing WeebCentral" [ref=e561] [cursor=pointer]:
+              - /url: /series/piece-of-cake--wc-01J76XY95SX33D1NMNVRGKEW2B
+              - generic [ref=e562]:
+                - img "Piece of Cake" [ref=e563]
+                - generic [ref=e567]: Scraped source
+                - generic [ref=e568]:
+                  - generic [ref=e569]: WeebCentral
+                  - generic [ref=e570]:
+                    - paragraph [ref=e571]: Piece of Cake
+                    - paragraph [ref=e572]: Curated in the night room
+              - generic [ref=e573]:
+                - generic [ref=e574]:
+                  - generic [ref=e575]:
+                    - paragraph [ref=e576]: Piece of Cake
+                    - paragraph
+                  - generic [ref=e577]: MANGA
+                - generic [ref=e579]: Ongoing
+                - generic [ref=e581]: WeebCentral
+            - link "One Piece - Shokugeki no Sanji Scraped source WeebCentral One Piece - Shokugeki no Sanji Curated in the night room One Piece - Shokugeki no Sanji MANGA Ongoing WeebCentral" [ref=e582] [cursor=pointer]:
+              - /url: /series/one-piece-shokugeki-no-sanji--wc-01J76XYH1QRTNBVJM1KDPWHA6P
+              - generic [ref=e583]:
+                - img "One Piece - Shokugeki no Sanji" [ref=e584]
+                - generic [ref=e588]: Scraped source
+                - generic [ref=e589]:
+                  - generic [ref=e590]: WeebCentral
+                  - generic [ref=e591]:
+                    - paragraph [ref=e592]: One Piece - Shokugeki no Sanji
+                    - paragraph [ref=e593]: Curated in the night room
+              - generic [ref=e594]:
+                - generic [ref=e595]:
+                  - generic [ref=e596]:
+                    - paragraph [ref=e597]: One Piece - Shokugeki no Sanji
+                    - paragraph
+                  - generic [ref=e598]: MANGA
+                - generic [ref=e600]: Ongoing
+                - generic [ref=e602]: WeebCentral
+            - link "One Piece - Ace's Story - The Manga Scraped source WeebCentral One Piece - Ace's Story - The Manga Curated in the night room One Piece - Ace's Story - The Manga MANGA Ongoing WeebCentral" [ref=e603] [cursor=pointer]:
+              - /url: /series/one-piece-aces-story-the-manga--wc-01J76XYH1N5PBX33GWTXVXR43F
+              - generic [ref=e604]:
+                - img "One Piece - Ace's Story - The Manga" [ref=e605]
+                - generic [ref=e609]: Scraped source
+                - generic [ref=e610]:
+                  - generic [ref=e611]: WeebCentral
+                  - generic [ref=e612]:
+                    - paragraph [ref=e613]: One Piece - Ace's Story - The Manga
+                    - paragraph [ref=e614]: Curated in the night room
+              - generic [ref=e615]:
+                - generic [ref=e616]:
+                  - generic [ref=e617]:
+                    - paragraph [ref=e618]: One Piece - Ace's Story - The Manga
+                    - paragraph
+                  - generic [ref=e619]: MANGA
+                - generic [ref=e621]: Ongoing
+                - generic [ref=e623]: WeebCentral
+            - link "One Piece (Color) Scraped source WeebCentral One Piece (Color) Curated in the night room One Piece (Color) MANGA Ongoing WeebCentral" [ref=e624] [cursor=pointer]:
+              - /url: /series/one-piece-color--wc-01J76XYAQSGEJPXCSCVPQ3MHZM
+              - generic [ref=e625]:
+                - img "One Piece (Color)" [ref=e626]
+                - generic [ref=e630]: Scraped source
+                - generic [ref=e631]:
+                  - generic [ref=e632]: WeebCentral
+                  - generic [ref=e633]:
+                    - paragraph [ref=e634]: One Piece (Color)
+                    - paragraph [ref=e635]: Curated in the night room
+              - generic [ref=e636]:
+                - generic [ref=e637]:
+                  - generic [ref=e638]:
+                    - paragraph [ref=e639]: One Piece (Color)
+                    - paragraph
+                  - generic [ref=e640]: MANGA
+                - generic [ref=e642]: Ongoing
+                - generic [ref=e644]: WeebCentral
+  - contentinfo [ref=e645]:
+    - generic [ref=e646]:
+      - generic [ref=e647]:
+        - paragraph [ref=e648]: Inkmori
+        - paragraph [ref=e649]: The digital curator / quiet shelves, faster reading.
+      - generic [ref=e650]:
+        - link "Browse" [ref=e651] [cursor=pointer]:
+          - /url: /
+        - link "Search" [ref=e653] [cursor=pointer]:
+          - /url: /search
+        - link "Library" [ref=e655] [cursor=pointer]:
+          - /url: /library
+        - link "Reading room" [ref=e657] [cursor=pointer]:
+          - /url: /read/vagabond/chapter-327

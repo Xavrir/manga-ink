@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inkmori - Reading Room</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8FA382", // Muted Sage
+                        "on-primary": "#1A1C18",
+                        "primary-container": "#3D4B37",
+                        "on-primary-container": "#DCE7D1",
+                        "secondary": "#E4E3DB", // Soft Cream accent
+                        "on-secondary": "#31312C",
+                        "tertiary": "#A0D0CB",
+                        "background": "#1A1C18", // Nocturne Dark
+                        "on-background": "#E2E3DC",
+                        "surface": "#1A1C18",
+                        "on-surface": "#E2E3DC",
+                        "surface-variant": "#44483E",
+                        "on-surface-variant": "#C4C8BA",
+                        "outline": "#8E9286",
+                        "outline-variant": "#44483E",
+                        "surface-container-lowest": "#0F100D",
+                        "surface-container-low": "#1C1E1A",
+                        "surface-container": "#20221E",
+                        "surface-container-high": "#2B2D28",
+                        "surface-container-highest": "#363832",
+                        "primary-fixed-dim": "#8FA382",
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #1A1C18;
+            color: #E2E3DC;
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .reading-progress-thread {
+            background: linear-gradient(to right, #8FA382, #E4E3DB);
+            height: 2px;
+            width: 45%; /* Simulated progress */
+        }
+        /* Custom scrollbar for deep dark immersion */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #1A1C18; }
+        ::-webkit-scrollbar-thumb { background: #2B2D28; border-radius: 2px; }
+        ::-webkit-scrollbar-thumb:hover { background: #8FA382; }
+    </style>
+</head>
+<body class="bg-background text-on-surface overflow-x-hidden">
+<!-- READING PROGRESS THREAD -->
+<div class="fixed top-0 left-0 w-full z-[100] h-[2px] bg-surface-container-low">
+<div class="reading-progress-thread shadow-[0_0_8px_rgba(143,163,130,0.4)]"></div>
+</div>
+<!-- MINIMALIST TOP BAR -->
+<header class="fixed top-0 w-full z-[60] bg-[#1A1C18]/40 backdrop-blur-md px-6 py-4 flex justify-between items-center transition-opacity duration-500 hover:opacity-100 opacity-60 border-b border-outline-variant/10">
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+<span class="font-body text-sm tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity">Back to Series</span>
+</button>
+<div class="h-4 w-[1px] bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<h1 class="font-headline italic text-lg text-primary leading-tight">Vagabond</h1>
+<p class="font-body text-[10px] text-on-surface-variant tracking-[0.2em] uppercase">Chapter 327: The Flow</p>
+</div>
+</div>
+<div class="flex items-center gap-8">
+<div class="hidden md:flex items-center gap-6">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-xs font-medium">
+<span class="material-symbols-outlined text-[18px]">vertical_align_bottom</span>
+<span>VERTICAL</span>
+</button>
+<button class="flex items-center gap-2 text-primary transition-colors text-xs font-bold border-b border-primary/40">
+<span class="material-symbols-outlined text-[18px]">auto_stories</span>
+<span>PAGINATED</span>
+</button>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center border border-outline-variant/20">
+<span class="material-symbols-outlined text-[18px]">account_circle</span>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN READING CANVAS -->
+<main class="relative min-h-screen flex flex-col items-center pt-20 pb-32">
+<!-- THE ARTWORK CONTAINER -->
+<section class="max-w-[1000px] w-full px-4 md:px-0 flex flex-col items-center gap-0">
+<!-- MANGA PAGE 1 -->
+<div class="relative w-full aspect-[2/3] md:aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img alt="Manga Art" class="w-full h-full object-contain" data-alt="high contrast black and white manga illustration showing a samurai standing in a rainy bamboo forest with dramatic ink wash textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARHZKPoW-u8jdXELPI3DHzPzWS2Nbw8-85Wm_Qk1nRQmUZhEmkERtre1VRA-O56uWIC65GBtGcp2w5TIlY5LCGCaIaXh3dqje4eLWiGiSyejhWSRLcwMStub-1dLlOmAjcibPW3KjA29kLyq2BrIfXFKZrZnRtKe1kfdmpfpCztDXSSa-FznvVNhkqF1pHOOFXYyO8xEFa9Dd7fck8YyGrxIRW-auPapLjUo7JkbkkAquCrNrLg2OyVeEE1hN_7I8f2QUw9YCBUF4"/>
+</div>
+<!-- SUBTLE DIVIDER (NO LINES) -->
+<div class="h-8 bg-background w-full"></div>
+<!-- MANGA PAGE 2 -->
+<div class="relative w-full aspect-[2/3] md:aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img alt="Manga Art" class="w-full h-full object-contain" data-alt="cinematic close up of a characters eyes in a manga style with intense detail and fine line work and expressive shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt62N9ciJvL-9nINxApsXQ3O81d6QPrNMm67o0d6MMem1zD85j_9tf3neeJB9l29VfaP9N8Jhm6z6jFgI9EryYl9w3VRzq9yZA2e4C0tLzOM2qRAWVHMSCLeJWx3esaSj7wUWeU7UencI8Rk15gdk-XWzWVfKDohqBbQN3HKNN19C5DB6xZyz2y4zvIiQTqf5hU3Ge7LZilM5enmlUyICmcw1-IOiSOHCxmsCKanHf52K-W_uuMoyogeGZqClfMcA1xCQIuJ1VuiE"/>
+</div>
+<!-- NATIVE AD INTEGRATION -->
+<aside class="w-full my-24 px-8 py-16 bg-surface-container-low/50 flex flex-col items-center text-center border-y border-outline-variant/10">
+<span class="text-[10px] tracking-[0.3em] text-on-surface-variant/40 mb-8 uppercase">Curated Discovery</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center max-w-2xl">
+<div class="space-y-4">
+<h3 class="font-headline text-2xl text-primary">The Art of Line</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">Experience the physical editions. Hand-bound, premium paper, and exclusive ink prints for the true collector.</p>
+<button class="px-6 py-2 bg-primary text-on-primary text-xs font-bold rounded-sm hover:scale-105 transition-transform uppercase tracking-widest">Explore Boutique</button>
+</div>
+<div class="aspect-square bg-surface-container overflow-hidden rounded-lg grayscale hover:grayscale-0 transition-all duration-700 shadow-xl border border-outline-variant/20">
+<img alt="Luxury Book" class="w-full h-full object-cover" data-alt="aesthetic shot of a luxury black bound book on a minimalist wooden table with soft morning light from a window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeRtItOTSsBxkEyWkUIhWAvUzDiT2ohRriRaZgFJ8xweRlhbES8CpZbyDd2a6Y1lcSo1iCGLyrJjboDl3a2jiStUC9YKDfY2cq4sfzJm3w9fVmWsT062oTNRH3Z1-kUn_B4oV4h1NJy51ws4cH43iz1XhuMaZXreoSBX8sf2A8FQu8h8ccK9EIUM4IUehQjejJXSBEsnOsG59XOA1yj0Sc9Quw_S8R2XhWgabA349bwNYdtZQKw5Awhw8SrEYLNWT4nAd_XzxMd9g"/>
+</div>
+</div>
+</aside>
+<!-- MANGA PAGE 3 -->
+<div class="relative w-full aspect-[2/3] md:aspect-[3/4] overflow-hidden bg-surface-container-lowest">
+<img alt="Manga Art" class="w-full h-full object-contain" data-alt="expansive double page spread manga landscape of a traditional japanese village nestled in misty mountains at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD1KQMgu02RjJsFTp4uWbbvf9nIAWGLb4nkXHpYwESRiWJOEsTlCmf84qCd0JCklDUaPukRw4M7mIIMCyBiGxmJcSJBL6rMtvwL-Yr3esTs0xg8p3A2QXaBNCqWPaKV8d3LnYw5ca_kZcr3AW8qiZyGO4meC9fhqRYy9cIDRvaZFkApgfsaw4-00iFSivQWn5fZvJD_E-Ahi55lFUXMqXfKIlMW4Jt2uIv7QH2OFQICGOuHjswxffFDcF8I4wV8CO0sX8EpjA1Gt8"/>
+</div>
+</section>
+<!-- END OF CHAPTER CTA -->
+<section class="mt-32 w-full max-w-4xl px-8 flex flex-col items-center">
+<div class="h-[1px] w-24 bg-outline-variant/20 mb-16"></div>
+<p class="font-headline italic text-4xl text-on-surface text-center mb-4">You have reached the shore.</p>
+<p class="font-body text-on-surface-variant text-sm tracking-widest uppercase mb-12">Chapter 327 Complete</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+<button class="group p-8 bg-surface-container-low hover:bg-surface-container-high transition-all flex flex-col items-center gap-4 text-center">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">history</span>
+<span class="text-xs tracking-widest font-bold">PREVIOUS</span>
+<span class="text-[10px] text-on-surface-variant/60">Chapter 326</span>
+</button>
+<div class="p-8 bg-surface-container-highest border border-primary/20 flex flex-col items-center gap-4 text-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span class="text-xs tracking-widest font-bold text-primary">CONTINUE</span>
+<span class="text-[10px] text-on-surface-variant">Chapter 328: Echoes</span>
+</div>
+<button class="group p-8 bg-surface-container-low hover:bg-surface-container-high transition-all flex flex-col items-center gap-4 text-center">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">forum</span>
+<span class="text-xs tracking-widest font-bold">DISCUSS</span>
+<span class="text-[10px] text-on-surface-variant/60">1.2k comments</span>
+</button>
+</div>
+</section>
+</main>
+<!-- FLOATING READER CONTROLS -->
+<nav class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[70] flex items-center gap-1 bg-surface-container/90 backdrop-blur-2xl px-2 py-2 rounded-full border border-outline-variant/20 shadow-2xl transition-all duration-300 hover:scale-105">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">first_page</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">navigate_before</span>
+</button>
+<div class="px-6 py-2 bg-surface-container-highest rounded-full flex items-center gap-3 cursor-pointer group border border-outline-variant/10">
+<span class="text-[11px] font-bold tracking-tighter">PAGE</span>
+<span class="text-primary font-headline italic text-lg leading-none">12</span>
+<span class="text-[10px] text-on-surface-variant/40">/</span>
+<span class="text-[11px] font-bold tracking-tighter opacity-60">24</span>
+<span class="material-symbols-outlined text-xs text-on-surface-variant group-hover:translate-y-[-2px] transition-transform">expand_less</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">navigate_next</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">last_page</span>
+</button>
+<div class="w-[1px] h-4 bg-outline-variant/30 mx-2"></div>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">zoom_in</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">brightness_6</span>
+</button>
+</nav>
+<!-- SETTINGS SIDEBAR OVERLAY (HIDDEN BY DEFAULT) -->
+<div class="fixed inset-0 z-[110] bg-background/60 backdrop-blur-sm pointer-events-none opacity-0 transition-opacity"></div>
+<div class="fixed right-0 top-0 h-full w-80 bg-surface-container-low z-[120] translate-x-full transition-transform duration-500 shadow-[-20px_0_40px_rgba(0,0,0,0.5)] p-12 border-l border-outline-variant/10">
+<div class="flex flex-col h-full">
+<div class="flex justify-between items-center mb-16">
+<span class="font-headline italic text-2xl">Refinement</span>
+<button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="space-y-12">
+<div>
+<h4 class="text-[10px] tracking-[0.2em] uppercase text-on-surface-variant mb-6">Reading Orientation</h4>
+<div class="flex flex-col gap-3">
+<button class="w-full text-left py-3 px-4 bg-surface-container-high rounded-sm border border-primary/20 flex justify-between items-center">
+<span class="text-sm font-bold">Paginated</span>
+<span class="material-symbols-outlined text-primary text-sm">check</span>
+</button>
+<button class="w-full text-left py-3 px-4 bg-background/50 text-on-surface-variant rounded-sm hover:bg-surface-container transition-colors">
+<span class="text-sm font-medium">Vertical Scroll</span>
+</button>
+<button class="w-full text-left py-3 px-4 bg-background/50 text-on-surface-variant rounded-sm hover:bg-surface-container transition-colors">
+<span class="text-sm font-medium">Double Page</span>
+</button>
+</div>
+</div>
+<div>
+<h4 class="text-[10px] tracking-[0.2em] uppercase text-on-surface-variant mb-6">Surface Luminance</h4>
+<input class="w-full accent-primary h-1 bg-surface-container-highest rounded-full appearance-none cursor-pointer" type="range"/>
+<div class="flex justify-between mt-2">
+<span class="material-symbols-outlined text-xs text-on-surface-variant">brightness_low</span>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">brightness_high</span>
+</div>
+</div>
+<div>
+<h4 class="text-[10px] tracking-[0.2em] uppercase text-on-surface-variant mb-6">Image Quality</h4>
+<div class="flex gap-2">
+<button class="flex-1 py-2 bg-surface-container-highest text-[10px] font-bold tracking-widest text-on-surface-variant">ECO</button>
+<button class="flex-1 py-2 bg-primary text-on-primary text-[10px] font-bold tracking-widest">ULTRA</button>
+</div>
+</div>
+</div>
+<div class="mt-auto">
+<p class="text-[10px] text-on-surface-variant/40 font-body leading-relaxed">
+                    Designed for visual immersion. <br/>
+                    © 2024 Inkmori. The Digital Curator.
+                </p>
+</div>
+</div>
+</div>
+<!-- SUBTLE FLOATING BRAND ANCHOR (BOTTOM RIGHT) -->
+<div class="fixed bottom-8 right-8 z-[60] flex flex-col items-end gap-1 pointer-events-none opacity-40 hover:opacity-100 transition-opacity">
+<span class="font-headline italic text-xl text-primary">Inkmori</span>
+<span class="text-[8px] tracking-[0.4em] text-on-surface-variant uppercase">Reading Room</span>
+</div>
+</body></html>

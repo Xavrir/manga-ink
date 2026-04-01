@@ -1,0 +1,8 @@
+Total messages: 6 (Errors: 0, Warnings: 0)
+
+[LOG] Error @ https://acscdn.com/script/aclib.js:0
+[LOG] ⌨️ Keyboard shortcuts: {H: Toggle header, M: Toggle menu, N: Next chapter, B: Previous chapter, F: Fullscreen} @ https://xbato.co.uk/assets/js/manga_reader_functions.js?id=edb1be368ac6de19f3ff:0
+[LOG] IndexedDB connection established @ https://xbato.co.uk/assets/js/read.min.js?id=b1546b20f7501809196e:0
+[LOG] IndexedDB connection established @ https://xbato.co.uk/assets/js/read.min.js?id=b1546b20f7501809196e:0
+[LOG] No saved reading position found @ https://xbato.co.uk/assets/js/read.min.js?id=b1546b20f7501809196e:0
+[LOG] Reading history saved to localStorage: {comic_id: 4280, chapter_id: 1231, comic_name: One Piece, comic_slug: one-piece, cover_image_path: /thumb/one-piece.webp} @ https://xbato.co.uk/assets/js/read.min.js?id=b1546b20f7501809196e:0

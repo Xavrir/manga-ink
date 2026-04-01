@@ -1,0 +1,108 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Back to series" [ref=e7] [cursor=pointer]:
+        - /url: /series/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07
+        - img [ref=e8]
+        - generic [ref=e10]: Back to series
+      - generic [ref=e12]:
+        - heading "Electric Tale! Pikachu" [level=1] [ref=e13]
+        - paragraph [ref=e14]: "Chapter 20: Epilogue \"Type:Wild\""
+    - generic [ref=e15]:
+      - generic [ref=e17]:
+        - button "Vertical" [ref=e18]
+        - button "Paginated" [ref=e19]
+      - button "Reader settings" [ref=e20]:
+        - img [ref=e21]
+      - img [ref=e25]
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - img "Electric Tale! Pikachu page 1" [ref=e32]
+      - img "Electric Tale! Pikachu page 2" [ref=e36]
+      - img "Electric Tale! Pikachu page 3" [ref=e40]
+      - img "Electric Tale! Pikachu page 4" [ref=e44]
+      - img "Electric Tale! Pikachu page 5" [ref=e48]
+      - img "Electric Tale! Pikachu page 6" [ref=e52]
+      - img "Electric Tale! Pikachu page 7" [ref=e56]
+      - img "Electric Tale! Pikachu page 8" [ref=e60]
+      - img "Electric Tale! Pikachu page 9" [ref=e64]
+      - complementary [ref=e65]:
+        - generic [ref=e66]: Curated discovery
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - heading "The art of line" [level=3] [ref=e69]
+            - paragraph [ref=e70]: "Experience the physical editions: hand-bound volumes, premium paper, and gallery-grade prints for readers who stay after the chapter ends."
+            - button "Explore boutique" [ref=e71]
+          - img "Electric Tale! Pikachu collector edition" [ref=e73]
+      - complementary "Reading room sponsor ad slot" [ref=e75]:
+        - generic [ref=e76]:
+          - generic [ref=e77]: Ad placement
+          - generic [ref=e78]: 728x90 / responsive
+        - generic [ref=e79]:
+          - paragraph [ref=e80]: Reading room sponsor
+          - paragraph [ref=e81]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+          - generic [ref=e82]:
+            - generic [ref=e83]: reader-mid
+            - generic [ref=e84]: Network-ready
+    - generic [ref=e85]:
+      - paragraph [ref=e87]: You have reached the shore.
+      - paragraph [ref=e88]: Chapter 20 complete
+      - generic [ref=e89]:
+        - link "Previous Chapter 19" [ref=e90] [cursor=pointer]:
+          - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/chapter-19-ash-vs-gary--ee500f1c-e977-40cf-adca-62add746586b
+          - img [ref=e91]
+          - generic [ref=e93]: Previous
+          - generic [ref=e94]: Chapter 19
+        - 'link "Continue Special: Missing Content / Supplement" [ref=e95] [cursor=pointer]':
+          - /url: /read/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07/special-missing-content-supplement--df66c37b-be90-4010-928e-9b47e68d219a
+          - img [ref=e97]
+          - generic [ref=e99]: Continue
+          - generic [ref=e100]: "Special: Missing Content / Supplement"
+        - link "Series folio Return to metadata and chapter list" [ref=e101] [cursor=pointer]:
+          - /url: /series/electric-tale-pikachu--7330f20b-5cac-469b-a232-7dd002175f07
+          - img [ref=e102]
+          - generic [ref=e108]: Series folio
+          - generic [ref=e109]: Return to metadata and chapter list
+  - navigation [ref=e110]:
+    - button "Go to first page" [ref=e111]:
+      - img [ref=e112]
+    - button "Previous page" [ref=e114]:
+      - img [ref=e115]
+    - button "PAGE 1 / 9" [ref=e117]:
+      - generic [ref=e118]: PAGE
+      - generic [ref=e119]: "1"
+      - generic [ref=e120]: / 9
+    - button "Next page" [ref=e121]:
+      - img [ref=e122]
+    - button "Go to last page" [ref=e124]:
+      - img [ref=e125]
+    - button "Cycle surface tone" [ref=e128]:
+      - img [ref=e129]
+  - complementary [ref=e135]:
+    - generic [ref=e136]:
+      - generic [ref=e137]: Refinement
+      - button [ref=e138]:
+        - img [ref=e139]
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - heading "Reading orientation" [level=4] [ref=e143]
+        - generic [ref=e144]:
+          - button "Vertical active" [ref=e145]:
+            - generic [ref=e146]: Vertical
+            - generic [ref=e147]: active
+          - button "Paginated" [ref=e148]:
+            - generic [ref=e149]: Paginated
+      - generic [ref=e150]:
+        - heading "Surface luminance" [level=4] [ref=e151]
+        - generic [ref=e152]:
+          - button "Nocturne active" [ref=e153]:
+            - generic [ref=e154]: Nocturne
+            - generic [ref=e155]: active
+          - button "Slate" [ref=e156]:
+            - generic [ref=e157]: Slate
+          - button "Paper" [ref=e158]:
+            - generic [ref=e159]: Paper
+      - generic [ref=e160]: Inkmori quietly bookmarks your current page in local browser storage so the library can reopen the chapter where you left it.
+    - generic [ref=e161]:
+      - text: Designed for visual immersion.
+      - text: Inkmori / Reading Room.

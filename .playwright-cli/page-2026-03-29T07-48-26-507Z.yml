@@ -1,0 +1,197 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Back to series" [ref=e7] [cursor=pointer]:
+        - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+        - img [ref=e8]
+        - generic [ref=e10]: Back to series
+      - button "Browse chapters" [ref=e11]:
+        - img [ref=e12]
+        - generic [ref=e16]: Chapters
+      - generic [ref=e18]:
+        - heading "One Piece" [level=1] [ref=e19]
+        - paragraph [ref=e20]: "Chapter 1178: Chapter 1178"
+    - generic [ref=e21]:
+      - generic [ref=e23]:
+        - button "Vertical" [ref=e24]
+        - button "Paginated" [ref=e25]
+      - button "Reader settings" [ref=e26]:
+        - img [ref=e27]
+      - img [ref=e31]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - img "One Piece page 1" [ref=e39]
+      - img "One Piece page 2" [ref=e44]
+      - generic [ref=e48]:
+        - img "One Piece page 3"
+      - img "One Piece page 4" [ref=e53]
+      - generic [ref=e57]:
+        - img "One Piece page 5"
+      - img "One Piece page 6" [ref=e62]
+      - img "One Piece page 7" [ref=e67]
+      - img "One Piece page 8" [ref=e72]
+      - img "One Piece page 9" [ref=e77]
+      - img "One Piece page 10" [ref=e82]
+      - img "One Piece page 11" [ref=e87]
+      - img "One Piece page 12" [ref=e92]
+      - img "One Piece page 13" [ref=e97]
+      - img "One Piece page 14" [ref=e102]
+      - complementary [ref=e103]:
+        - generic [ref=e104]: Curated discovery
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - heading "The art of line" [level=3] [ref=e107]
+            - paragraph [ref=e108]: "Experience the physical editions: hand-bound volumes, premium paper, and gallery-grade prints for readers who stay after the chapter ends."
+            - button "Explore boutique" [ref=e109]
+          - img "One Piece collector edition" [ref=e111]
+      - complementary "Reading room sponsor ad slot" [ref=e113]:
+        - generic [ref=e114]:
+          - generic [ref=e115]: Ad placement
+          - generic [ref=e116]: 728x90 / responsive
+        - generic [ref=e117]:
+          - paragraph [ref=e118]: Reading room sponsor
+          - paragraph [ref=e119]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+          - generic [ref=e120]:
+            - generic [ref=e121]: reader-mid
+            - generic [ref=e122]: Network-ready
+    - generic [ref=e123]:
+      - paragraph [ref=e125]: You have reached the shore.
+      - paragraph [ref=e126]: Chapter 1178 complete
+      - generic [ref=e127]:
+        - link "Previous Chapter 1177" [ref=e128] [cursor=pointer]:
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1177--wc-01KM3SB12GAYEEF70F09F3FHZA
+          - img [ref=e129]
+          - generic [ref=e131]: Previous
+          - generic [ref=e132]: Chapter 1177
+        - link "Series room You're on the latest chapter" [ref=e133] [cursor=pointer]:
+          - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+          - img [ref=e135]
+          - generic [ref=e137]: Series room
+          - generic [ref=e138]: You're on the latest chapter
+        - link "Series folio Return to metadata and chapter list" [ref=e139] [cursor=pointer]:
+          - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+          - img [ref=e140]
+          - generic [ref=e146]: Series folio
+          - generic [ref=e147]: Return to metadata and chapter list
+  - navigation [ref=e148]:
+    - button "Go to first page" [ref=e149]:
+      - img [ref=e150]
+    - button "Previous page" [ref=e152]:
+      - img [ref=e153]
+    - button "Open chapter browser" [ref=e155]:
+      - generic [ref=e156]: PAGE
+      - generic [ref=e157]: "1"
+      - generic [ref=e158]: / 14
+    - button "Next page" [ref=e159]:
+      - img [ref=e160]
+    - button "Go to last page" [ref=e162]:
+      - img [ref=e163]
+    - button "Cycle surface tone" [ref=e166]:
+      - img [ref=e167]
+  - button "Open chapter browser" [ref=e173]:
+    - img [ref=e174]
+    - generic [ref=e178]: Index
+  - complementary:
+    - generic:
+      - generic:
+        - generic: Reading index
+        - text: Chapters
+      - button:
+        - img
+    - generic:
+      - paragraph: Current
+      - paragraph: Chapter 1178
+      - paragraph: Chapter 1178
+    - generic:
+      - generic:
+        - link "Chapter 1178 Chapter 1178 1d ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1178--wc-01KMRF9PB6E2R9KVZQ3SDWQZNG
+          - generic:
+            - generic:
+              - paragraph: Chapter 1178
+              - paragraph: Chapter 1178
+          - generic: 1d ago
+        - link "Chapter 1177 Chapter 1177 10d ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1177--wc-01KM3SB12GAYEEF70F09F3FHZA
+          - generic:
+            - generic:
+              - paragraph: Chapter 1177
+              - paragraph: Chapter 1177
+          - generic: 10d ago
+        - link "Chapter 1176 Chapter 1176 23d ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1176--wc-01KK08PR6VFRFH2DYGHM0KSXPB
+          - generic:
+            - generic:
+              - paragraph: Chapter 1176
+              - paragraph: Chapter 1176
+          - generic: 23d ago
+        - link "Chapter 1175 Chapter 1175 29d ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1175--wc-01KJH7S1BCNVQ4YBA1EV6G2XEA
+          - generic:
+            - generic:
+              - paragraph: Chapter 1175
+              - paragraph: Chapter 1175
+          - generic: 29d ago
+        - link "Chapter 1174 Chapter 1174 1mo ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1174--wc-01KHBJQF3DTD2AEY1P7P857A25
+          - generic:
+            - generic:
+              - paragraph: Chapter 1174
+              - paragraph: Chapter 1174
+          - generic: 1mo ago
+        - link "Chapter 1173 Chapter 1173 2mo ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1173--wc-01KGQANRATX8PXAGDFJBA2JJSJ
+          - generic:
+            - generic:
+              - paragraph: Chapter 1173
+              - paragraph: Chapter 1173
+          - generic: 2mo ago
+        - link "Chapter 3 Chapter 3 19mo ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-3--wc-01J76XYYR7FFXEJKK4J072VTM4
+          - generic:
+            - generic:
+              - paragraph: Chapter 3
+              - paragraph: Chapter 3
+          - generic: 19mo ago
+        - link "Chapter 2 Chapter 2 19mo ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-2--wc-01J76XYYR7R8A4C9QK5HW9KVCJ
+          - generic:
+            - generic:
+              - paragraph: Chapter 2
+              - paragraph: Chapter 2
+          - generic: 19mo ago
+        - link "Chapter 1 Chapter 1 19mo ago":
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1--wc-01J76XYYR7VK2XCSHBZT8BZ4C2
+          - generic:
+            - generic:
+              - paragraph: Chapter 1
+              - paragraph: Chapter 1
+          - generic: 19mo ago
+  - complementary:
+    - generic:
+      - generic: Refinement
+      - button:
+        - img
+    - generic:
+      - generic:
+        - heading "Reading orientation" [level=4]
+        - generic:
+          - button "Vertical active":
+            - generic: Vertical
+            - generic: active
+          - button "Paginated":
+            - generic: Paginated
+      - generic:
+        - heading "Surface luminance" [level=4]
+        - generic:
+          - button "Nocturne active":
+            - generic: Nocturne
+            - generic: active
+          - button "Slate":
+            - generic: Slate
+          - button "Paper":
+            - generic: Paper
+      - generic: Inkmori quietly bookmarks your current page in local browser storage so the library can reopen the chapter where you left it.
+    - generic:
+      - text: Designed for visual immersion.
+      - text: Inkmori / Reading Room.

@@ -1,0 +1,161 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Inkmori" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Browse" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Search" [ref=e9] [cursor=pointer]:
+            - /url: /search
+          - link "Library" [ref=e10] [cursor=pointer]:
+            - /url: /library
+          - link "Random" [ref=e11] [cursor=pointer]:
+            - /url: /random
+      - generic [ref=e12]:
+        - button "Reader settings" [ref=e13]:
+          - img [ref=e14]
+        - button "Profile" [ref=e17]:
+          - img [ref=e18]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - img "One Piece" [ref=e26]
+          - generic [ref=e28]:
+            - link "Start reading" [ref=e29] [cursor=pointer]:
+              - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1178--wc-01KMRF9PB6E2R9KVZQ3SDWQZNG
+              - img [ref=e30]
+              - text: Start reading
+            - link "Bookmark" [ref=e32] [cursor=pointer]:
+              - /url: /library
+              - img [ref=e33]
+              - text: Bookmark
+        - generic [ref=e36]:
+          - navigation [ref=e37]:
+            - generic [ref=e38]: Library
+            - generic [ref=e39]: /
+            - generic [ref=e40]: WeebCentral
+            - generic [ref=e41]: /
+            - generic [ref=e42]: One Piece
+          - heading "One Piece" [level=1] [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - generic [ref=e46]: Author
+              - generic [ref=e47]: Unknown author
+            - generic [ref=e48]:
+              - generic [ref=e49]: Year
+              - generic [ref=e50]: "2026"
+            - generic [ref=e51]:
+              - generic [ref=e52]: Type
+              - generic [ref=e53]: Manga
+            - generic [ref=e54]:
+              - generic [ref=e55]: Status
+              - generic [ref=e56]: Ongoing
+          - generic [ref=e58]: WeebCentral
+          - generic [ref=e59]:
+            - heading "Synopsis" [level=3] [ref=e60]
+            - paragraph [ref=e61]: As a child, Monkey D. Luffy dreamed of becoming the King of the Pirates. But his life changed when he accidentally gained the power to stretch like rubber...at the cost of never being able to swim again! Now Luffy, with the help of a motley collection of nakama, is setting off in search of "One Piece," said to be the greatest treasure in the world...
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - heading "Chapter list" [level=2] [ref=e65]
+            - paragraph [ref=e66]: 9 entries
+          - generic [ref=e67]:
+            - paragraph [ref=e69]: Chapter catalog
+            - generic [ref=e70]:
+              - link "Chapter 1178 Chapter 1178 2d ago" [ref=e71] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1178--wc-01KMRF9PB6E2R9KVZQ3SDWQZNG
+                - generic [ref=e74]:
+                  - paragraph [ref=e75]: Chapter 1178
+                  - paragraph [ref=e76]: Chapter 1178
+                - generic [ref=e77]: 2d ago
+              - link "Chapter 1177 Chapter 1177 10d ago" [ref=e78] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1177--wc-01KM3SB12GAYEEF70F09F3FHZA
+                - generic [ref=e81]:
+                  - paragraph [ref=e82]: Chapter 1177
+                  - paragraph [ref=e83]: Chapter 1177
+                - generic [ref=e84]: 10d ago
+              - link "Chapter 1176 Chapter 1176 23d ago" [ref=e85] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1176--wc-01KK08PR6VFRFH2DYGHM0KSXPB
+                - generic [ref=e88]:
+                  - paragraph [ref=e89]: Chapter 1176
+                  - paragraph [ref=e90]: Chapter 1176
+                - generic [ref=e91]: 23d ago
+              - link "Chapter 1175 Chapter 1175 29d ago" [ref=e92] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1175--wc-01KJH7S1BCNVQ4YBA1EV6G2XEA
+                - generic [ref=e95]:
+                  - paragraph [ref=e96]: Chapter 1175
+                  - paragraph [ref=e97]: Chapter 1175
+                - generic [ref=e98]: 29d ago
+              - link "Chapter 1174 Chapter 1174 1mo ago" [ref=e99] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1174--wc-01KHBJQF3DTD2AEY1P7P857A25
+                - generic [ref=e102]:
+                  - paragraph [ref=e103]: Chapter 1174
+                  - paragraph [ref=e104]: Chapter 1174
+                - generic [ref=e105]: 1mo ago
+              - link "Chapter 1173 Chapter 1173 2mo ago" [ref=e106] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1173--wc-01KGQANRATX8PXAGDFJBA2JJSJ
+                - generic [ref=e109]:
+                  - paragraph [ref=e110]: Chapter 1173
+                  - paragraph [ref=e111]: Chapter 1173
+                - generic [ref=e112]: 2mo ago
+              - link "Chapter 3 Chapter 3 19mo ago" [ref=e113] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-3--wc-01J76XYYR7FFXEJKK4J072VTM4
+                - generic [ref=e116]:
+                  - paragraph [ref=e117]: Chapter 3
+                  - paragraph [ref=e118]: Chapter 3
+                - generic [ref=e119]: 19mo ago
+              - link "Chapter 2 Chapter 2 19mo ago" [ref=e120] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-2--wc-01J76XYYR7R8A4C9QK5HW9KVCJ
+                - generic [ref=e123]:
+                  - paragraph [ref=e124]: Chapter 2
+                  - paragraph [ref=e125]: Chapter 2
+                - generic [ref=e126]: 19mo ago
+              - link "Chapter 1 Chapter 1 19mo ago" [ref=e127] [cursor=pointer]:
+                - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1--wc-01J76XYYR7VK2XCSHBZT8BZ4C2
+                - generic [ref=e130]:
+                  - paragraph [ref=e131]: Chapter 1
+                  - paragraph [ref=e132]: Chapter 1
+                - generic [ref=e133]: 19mo ago
+        - complementary [ref=e134]:
+          - generic [ref=e135]:
+            - paragraph [ref=e136]: Editor's note
+            - paragraph [ref=e137]: Scraped live from WeebCentral for broader chapter coverage beyond the MangaDex-only MVP source.
+          - generic [ref=e138]:
+            - paragraph [ref=e139]: Reading setup
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - term [ref=e142]: Direction
+                - definition [ref=e143]: RTL
+              - generic [ref=e144]:
+                - term [ref=e145]: Latest
+                - definition [ref=e146]: Chapter 1178
+              - generic [ref=e147]:
+                - term [ref=e148]: Release
+                - definition [ref=e149]: 2d ago
+          - complementary "Series room sponsor ad slot" [ref=e150]:
+            - generic [ref=e151]:
+              - generic [ref=e152]: Ad placement
+              - generic [ref=e153]: 300x600 / responsive
+            - generic [ref=e154]:
+              - paragraph [ref=e155]: Series room sponsor
+              - paragraph [ref=e156]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+              - generic [ref=e157]:
+                - generic [ref=e158]: series-sidebar
+                - generic [ref=e159]: Network-ready
+  - contentinfo [ref=e160]:
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - paragraph [ref=e163]: Inkmori
+        - paragraph [ref=e164]: The digital curator / quiet shelves, faster reading.
+      - generic [ref=e165]:
+        - link "Browse" [ref=e166] [cursor=pointer]:
+          - /url: /
+        - link "Search" [ref=e168] [cursor=pointer]:
+          - /url: /search
+        - link "Library" [ref=e170] [cursor=pointer]:
+          - /url: /library
+        - link "Reading room" [ref=e172] [cursor=pointer]:
+          - /url: /search

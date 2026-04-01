@@ -1,0 +1,113 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Back to series" [ref=e7] [cursor=pointer]:
+        - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+        - img [ref=e8]
+        - generic [ref=e10]: Back to series
+      - generic [ref=e12]:
+        - heading "One Piece" [level=1] [ref=e13]
+        - paragraph [ref=e14]: "Chapter 1178: Chapter 1178"
+    - generic [ref=e15]:
+      - generic [ref=e17]:
+        - button "Vertical" [ref=e18]
+        - button "Paginated" [ref=e19]
+      - button "Reader settings" [ref=e20]:
+        - img [ref=e21]
+      - img [ref=e25]
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - img "One Piece page 1" [ref=e33]
+      - img "One Piece page 2" [ref=e38]
+      - img "One Piece page 3" [ref=e43]
+      - img "One Piece page 4" [ref=e48]
+      - img "One Piece page 5" [ref=e53]
+      - img "One Piece page 6" [ref=e58]
+      - img "One Piece page 7" [ref=e63]
+      - img "One Piece page 8" [ref=e68]
+      - img "One Piece page 9" [ref=e73]
+      - img "One Piece page 10" [ref=e78]
+      - img "One Piece page 11" [ref=e83]
+      - img "One Piece page 12" [ref=e88]
+      - img "One Piece page 13" [ref=e93]
+      - img "One Piece page 14" [ref=e98]
+      - complementary [ref=e99]:
+        - generic [ref=e100]: Curated discovery
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - heading "The art of line" [level=3] [ref=e103]
+            - paragraph [ref=e104]: "Experience the physical editions: hand-bound volumes, premium paper, and gallery-grade prints for readers who stay after the chapter ends."
+            - button "Explore boutique" [ref=e105]
+          - img "One Piece collector edition" [ref=e107]
+      - complementary "Reading room sponsor ad slot" [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]: Ad placement
+          - generic [ref=e112]: 728x90 / responsive
+        - generic [ref=e113]:
+          - paragraph [ref=e114]: Reading room sponsor
+          - paragraph [ref=e115]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+          - generic [ref=e116]:
+            - generic [ref=e117]: reader-mid
+            - generic [ref=e118]: Network-ready
+    - generic [ref=e119]:
+      - paragraph [ref=e121]: You have reached the shore.
+      - paragraph [ref=e122]: Chapter 1178 complete
+      - generic [ref=e123]:
+        - link "Previous Chapter 1177" [ref=e124] [cursor=pointer]:
+          - /url: /read/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK/chapter-1177--wc-01KM3SB12GAYEEF70F09F3FHZA
+          - img [ref=e125]
+          - generic [ref=e127]: Previous
+          - generic [ref=e128]: Chapter 1177
+        - link "Series room You're on the latest chapter" [ref=e129] [cursor=pointer]:
+          - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+          - img [ref=e131]
+          - generic [ref=e133]: Series room
+          - generic [ref=e134]: You're on the latest chapter
+        - link "Series folio Return to metadata and chapter list" [ref=e135] [cursor=pointer]:
+          - /url: /series/one-piece--wc-01J76XY7E9FNDZ1DBBM6PBJPFK
+          - img [ref=e136]
+          - generic [ref=e142]: Series folio
+          - generic [ref=e143]: Return to metadata and chapter list
+  - navigation [ref=e144]:
+    - button "Go to first page" [ref=e145]:
+      - img [ref=e146]
+    - button "Previous page" [ref=e148]:
+      - img [ref=e149]
+    - button "PAGE 1 / 14" [ref=e151]:
+      - generic [ref=e152]: PAGE
+      - generic [ref=e153]: "1"
+      - generic [ref=e154]: / 14
+    - button "Next page" [ref=e155]:
+      - img [ref=e156]
+    - button "Go to last page" [ref=e158]:
+      - img [ref=e159]
+    - button "Cycle surface tone" [ref=e162]:
+      - img [ref=e163]
+  - complementary [ref=e169]:
+    - generic [ref=e170]:
+      - generic [ref=e171]: Refinement
+      - button [ref=e172]:
+        - img [ref=e173]
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - heading "Reading orientation" [level=4] [ref=e177]
+        - generic [ref=e178]:
+          - button "Vertical active" [ref=e179]:
+            - generic [ref=e180]: Vertical
+            - generic [ref=e181]: active
+          - button "Paginated" [ref=e182]:
+            - generic [ref=e183]: Paginated
+      - generic [ref=e184]:
+        - heading "Surface luminance" [level=4] [ref=e185]
+        - generic [ref=e186]:
+          - button "Nocturne active" [ref=e187]:
+            - generic [ref=e188]: Nocturne
+            - generic [ref=e189]: active
+          - button "Slate" [ref=e190]:
+            - generic [ref=e191]: Slate
+          - button "Paper" [ref=e192]:
+            - generic [ref=e193]: Paper
+      - generic [ref=e194]: Inkmori quietly bookmarks your current page in local browser storage so the library can reopen the chapter where you left it.
+    - generic [ref=e195]:
+      - text: Designed for visual immersion.
+      - text: Inkmori / Reading Room.

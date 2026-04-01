@@ -1,0 +1,171 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Back to series" [ref=e7] [cursor=pointer]:
+        - /url: /series/vagabond
+        - img [ref=e8]
+        - generic [ref=e10]: Back to series
+      - button "Browse chapters" [ref=e11]:
+        - img [ref=e12]
+        - generic [ref=e16]: Chapters
+      - generic [ref=e18]:
+        - heading "Vagabond" [level=1] [ref=e19]
+        - paragraph [ref=e20]: "Chapter 327: Snow on the ridge"
+    - generic [ref=e21]:
+      - generic [ref=e23]:
+        - button "Vertical" [ref=e24]
+        - button "Paginated" [ref=e25]
+      - button "Reader settings" [ref=e26]:
+        - img [ref=e27]
+      - img [ref=e31]
+  - main [ref=e34]:
+    - generic [ref=e35]:
+      - img "Vagabond page 1" [ref=e39]
+      - img "Vagabond page 2" [ref=e44]
+      - img "Vagabond page 3" [ref=e49]
+      - img "Vagabond page 4" [ref=e54]
+      - img "Vagabond page 5" [ref=e59]
+      - img "Vagabond page 6" [ref=e64]
+      - img "Vagabond page 7" [ref=e69]
+      - img "Vagabond page 8" [ref=e74]
+      - img "Vagabond page 9" [ref=e79]
+      - img "Vagabond page 10" [ref=e84]
+      - img "Vagabond page 11" [ref=e89]
+      - img "Vagabond page 12" [ref=e94]
+      - img "Vagabond page 13" [ref=e99]
+      - img "Vagabond page 14" [ref=e104]
+      - img "Vagabond page 15" [ref=e109]
+      - img "Vagabond page 16" [ref=e114]
+      - img "Vagabond page 17" [ref=e119]
+      - complementary [ref=e120]:
+        - generic [ref=e121]: Curated discovery
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - heading "The art of line" [level=3] [ref=e124]
+            - paragraph [ref=e125]: "Experience the physical editions: hand-bound volumes, premium paper, and gallery-grade prints for readers who stay after the chapter ends."
+            - button "Explore boutique" [ref=e126]
+          - img "Vagabond collector edition" [ref=e128]
+      - complementary "Reading room sponsor ad slot" [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]: Ad placement
+          - generic [ref=e133]: 728x90 / responsive
+        - generic [ref=e134]:
+          - paragraph [ref=e135]: Reading room sponsor
+          - paragraph [ref=e136]: Reserved integration point for early ad partners without turning the room into a disposable feed.
+          - generic [ref=e137]:
+            - generic [ref=e138]: reader-mid
+            - generic [ref=e139]: Network-ready
+    - generic [ref=e140]:
+      - paragraph [ref=e142]: You have reached the shore.
+      - paragraph [ref=e143]: Chapter 327 complete
+      - generic [ref=e144]:
+        - link "Previous Chapter 326" [ref=e145] [cursor=pointer]:
+          - /url: /read/vagabond/chapter-326
+          - img [ref=e146]
+          - generic [ref=e148]: Previous
+          - generic [ref=e149]: Chapter 326
+        - link "Series room You're on the latest chapter" [ref=e150] [cursor=pointer]:
+          - /url: /series/vagabond
+          - img [ref=e152]
+          - generic [ref=e154]: Series room
+          - generic [ref=e155]: You're on the latest chapter
+        - link "Series folio Return to metadata and chapter list" [ref=e156] [cursor=pointer]:
+          - /url: /series/vagabond
+          - img [ref=e157]
+          - generic [ref=e163]: Series folio
+          - generic [ref=e164]: Return to metadata and chapter list
+  - navigation [ref=e165]:
+    - button "Go to first page" [ref=e166]:
+      - img [ref=e167]
+    - button "Previous page" [ref=e169]:
+      - img [ref=e170]
+    - button "Open chapter browser" [ref=e172]:
+      - img [ref=e173]
+      - generic [ref=e177]: CHAPTERS
+      - generic [ref=e178]: "1"
+      - generic [ref=e179]: / 17
+    - button "Next page" [ref=e180]:
+      - img [ref=e181]
+    - button "Go to last page" [ref=e183]:
+      - img [ref=e184]
+    - button "Cycle surface tone" [ref=e187]:
+      - img [ref=e188]
+  - button "Open chapter browser" [ref=e194]:
+    - img [ref=e195]
+    - generic [ref=e199]: Chapters
+  - complementary:
+    - generic:
+      - generic:
+        - generic: Reading index
+        - text: Chapters
+      - button:
+        - img
+    - generic:
+      - paragraph: Current
+      - paragraph: Chapter 327
+      - paragraph: Snow on the ridge
+    - generic:
+      - generic:
+        - link "Chapter 327 Snow on the ridge 3 days ago":
+          - /url: /read/vagabond/chapter-327
+          - generic:
+            - generic:
+              - paragraph: Chapter 327
+              - paragraph: Snow on the ridge
+          - generic: 3 days ago
+        - link "Chapter 326 The cut before dawn last week":
+          - /url: /read/vagabond/chapter-326
+          - generic:
+            - generic:
+              - paragraph: Chapter 326
+              - paragraph: The cut before dawn
+          - generic: last week
+        - link "Chapter 325 Rain, straw, silence 11 days ago":
+          - /url: /read/vagabond/chapter-325
+          - generic:
+            - generic:
+              - paragraph: Chapter 325
+              - paragraph: Rain, straw, silence
+          - generic: 11 days ago
+        - link "Chapter 324 Riverbank discipline 2 weeks ago":
+          - /url: /read/vagabond/chapter-324
+          - generic:
+            - generic:
+              - paragraph: Chapter 324
+              - paragraph: Riverbank discipline
+          - generic: 2 weeks ago
+        - link "Chapter 323 Lanterns in the brush 3 weeks ago":
+          - /url: /read/vagabond/chapter-323
+          - generic:
+            - generic:
+              - paragraph: Chapter 323
+              - paragraph: Lanterns in the brush
+          - generic: 3 weeks ago
+  - complementary:
+    - generic:
+      - generic: Refinement
+      - button:
+        - img
+    - generic:
+      - generic:
+        - heading "Reading orientation" [level=4]
+        - generic:
+          - button "Vertical active":
+            - generic: Vertical
+            - generic: active
+          - button "Paginated":
+            - generic: Paginated
+      - generic:
+        - heading "Surface luminance" [level=4]
+        - generic:
+          - button "Nocturne active":
+            - generic: Nocturne
+            - generic: active
+          - button "Slate":
+            - generic: Slate
+          - button "Paper":
+            - generic: Paper
+      - generic: Inkmori quietly bookmarks your current page in local browser storage so the library can reopen the chapter where you left it.
+    - generic:
+      - text: Designed for visual immersion.
+      - text: Inkmori / Reading Room.
